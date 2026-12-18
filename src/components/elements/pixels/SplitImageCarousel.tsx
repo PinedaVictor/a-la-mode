@@ -54,6 +54,21 @@ export const SplitImageCarousel: FC = () => {
     }
   });
 
+  // Warm the cache for the other slides once the page has loaded, so the
+  // auto-advance never slides in an image that is still downloading.
+  useEffect(() => {
+    const warm = () =>
+      images.slice(1).forEach(({ image }) => {
+        new Image().src = image;
+      });
+    if (document.readyState === "complete") {
+      warm();
+      return;
+    }
+    window.addEventListener("load", warm, { once: true });
+    return () => window.removeEventListener("load", warm);
+  }, []);
+
   useEffect(() => {
     const timer = setTimeout(next, 3000);
     return () => clearTimeout(timer);
@@ -112,6 +127,9 @@ export const SplitImageCarousel: FC = () => {
                 // TODO: Alt text in data object
                 alt="Make sure alt text is in data"
                 className="object-cover h-full w-full"
+                decoding="async"
+                // First slide is the page's largest image: fetch it first.
+                {...(item === 0 ? { fetchpriority: "high" } : {})}
               />
             </picture>
           </animated.div>

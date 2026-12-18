@@ -112,6 +112,7 @@ const Video: FC<{ id: string; title: string }> = ({ id, title }) => {
           <img
             src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
             alt={title}
+            loading="lazy"
             className="h-full w-full object-cover"
           />
           <span className="absolute left-1/2 top-1/2 flex h-16 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-2xl bg-red text-offWhite shadow-lg transition group-hover:scale-110">

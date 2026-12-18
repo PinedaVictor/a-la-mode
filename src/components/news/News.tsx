@@ -42,6 +42,7 @@ export const News: React.FC = () => {
         <div className="md:text-center mb-5  lg:ml-36 lg:mr-36">
           <img
             src={an}
+            loading="lazy"
             className=" drop-shadow-[-25px_35px_35px_rgba(0,0,0,0.30)] mb-8"
           />
         </div>

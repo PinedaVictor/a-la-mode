@@ -19,6 +19,8 @@ export const WebDisplay: React.FC<WebDisplayProps> = (props) => {
               width={1080}
               height={1080}
               alt={props.image.altText}
+              loading="lazy"
+              decoding="async"
             />
           </picture>
         </div>

@@ -26,8 +26,6 @@ module.exports = {
       BN: ["BebasNeue"],
       TY: ["Tommy"],
       BR: ["BAYER"],
-      MN: ["Marksman"],
-      TE: ["Torque"],
       SFM: ["sanfranmid"],
       SFR: ["reg"],
     },
