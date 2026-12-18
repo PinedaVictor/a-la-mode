@@ -1,7 +1,6 @@
 import React from "react";
 import { getAnalytics, logEvent } from "firebase/analytics";
 import { getApp } from "firebase/app";
-import { H1 } from "../elements";
 import { Art } from "../office";
 import { ExternalLink } from "../atomic/atoms";
 
@@ -14,23 +13,23 @@ export const NFTLAB: React.FC = () => {
 
   return (
     <>
-      <section className=" bg-offWhite grid mt-40 mb-40 w-screen p-5  md:grid-cols-2 lg:grid-cols-3  lg:pr-1">
-        <div className=" text-4xl p-5 font-TY md:text-right">
-          <div>
-            <H1 heading="Art" />
-          </div>
-          <div className="pt-4 font-SFR underline text-orange font-bold">
+      <section className=" grid mt-4 mb-10 w-screen p-5  md:grid-cols-2 lg:grid-cols-3  lg:pr-1">
+        <div className="p-5 md:text-right">
+          <p className="font-SFR text-lg lowercase text-offWhite/80 md:ml-auto max-w-[16rem]">
+            original art and custom travel posters inspired by my adventures.
+          </p>
+          <div className="mt-6">
             <ExternalLink
               link="https://www.etsy.com/shop/DreamlikedigitalCo?ref=dashboard-header"
               onClick={handleEtsyClick}
             >
-              Shop on Etsy
+              {/* a highlighter swipe: yellow marker across the lower part of
+                  the words, slightly crooked, darker where the pen paused */}
+              <span className="inline-block -rotate-2 px-2 font-BR text-3xl lowercase text-offBlack [background:linear-gradient(100deg,transparent_2%,#e6a902_4%,#e6a902_93%,#c48f00_96%,transparent_98%)] transition hover:rotate-0">
+                shop on etsy →
+              </span>
             </ExternalLink>
           </div>
-          <p className="pt-2 font-SFR text-base font-normal md:ml-auto max-w-[14rem]">
-            Explore my Etsy shop for original art and custom travel posters
-            inspired by my adventures.
-          </p>
         </div>
         <div className="drop-shadow-[25px_35px_35px_rgba(0,0,0,0.50)] ">
           <Art />

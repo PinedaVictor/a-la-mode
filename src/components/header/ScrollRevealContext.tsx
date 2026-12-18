@@ -16,7 +16,7 @@ export const ScrollRevealProvider: React.FC<{ children: React.ReactNode }> = (
   props
 ) => {
   // Defaults to visible so every page shows the header chat bubble. Home is
-  // the only page that hides it initially (via Announcements, below) until
+  // the only page that hides it initially (via NewsletterPromo, below) until
   // the user scrolls past its own chat CTA.
   const [chatRevealed, setChatRevealed] = useState(true);
 

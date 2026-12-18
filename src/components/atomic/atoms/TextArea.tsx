@@ -16,10 +16,10 @@ export const TextArea: React.FC<TextAreaProps> = (props) => {
   return (
     <div className="relative rounded-md rounded-b-none px-3 pb-1.5 pt-2.5">
       <div className="flex items-center justify-between">
-        <label htmlFor="comment" className="block leading-6 text-gray-900">
+        <label htmlFor="comment" className="block leading-6 text-offWhite">
           {props.label}
         </label>
-        <p className="text-xs text-gray-500">
+        <p className="text-xs text-offWhite/60">
           {remaining > 0
             ? `${remaining} more character${remaining === 1 ? "" : "s"} needed`
             : `${length} characters`}
@@ -32,7 +32,7 @@ export const TextArea: React.FC<TextAreaProps> = (props) => {
           id={props.id}
           placeholder={props.placeHolder}
           onChange={(e) => setLength(e.target.value.length)}
-          className="block w-full bg-iGrey rounded-md border-2 py-1.5 text-gray-900 shadow-sm ring-1 ring-inset ring-iGrey placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+          className="block w-full bg-iGreyDark rounded-md border-2 border-offWhite/30 py-1.5 text-offWhite shadow-sm ring-1 ring-inset ring-iGreyDark placeholder:text-offWhite/40 focus:ring-2 focus:ring-inset focus:ring-iBlue sm:text-sm sm:leading-6"
         />
       </div>
     </div>

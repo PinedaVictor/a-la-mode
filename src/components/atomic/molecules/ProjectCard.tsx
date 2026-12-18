@@ -33,7 +33,7 @@ export const ProjectCard: FC<Project> = (props) => {
   return (
     <LeftRightSpring left={false} height={250}>
       <div className=" p-7">
-        <div className=" border-2 p-3 rounded-md border-grey">
+        <div className=" border-2 p-3 rounded-md border-offWhite/20">
           <div className="rounded-t-lg flex flex-row justify-between items-center">
             <p className=" font-TY font-bold text-2xl">{props.title}</p>
             <Badge color={badgeColor} text={props.status} />

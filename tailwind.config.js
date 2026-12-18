@@ -8,6 +8,8 @@ module.exports = {
   theme: {
     extend: {},
     colors: {
+      transparent: "transparent",
+      current: "currentColor",
       offBlack: "#1b1b1b",
       yellow: "#e6a902",
       tan: "#d9cab8",
@@ -18,6 +20,8 @@ module.exports = {
       grey: "#dddddd",
       iBlue: "#147EFB",
       iGrey: "#E5E5EA",
+      // iMessage dark-mode received bubble, for the contact form.
+      iGreyDark: "#3A3A3C",
       red: "#d93030",
       green: "#04BF20",
       lightOrange: "#EB976E",
@@ -26,8 +30,6 @@ module.exports = {
       BN: ["BebasNeue"],
       TY: ["Tommy"],
       BR: ["BAYER"],
-      MN: ["Marksman"],
-      TE: ["Torque"],
       SFM: ["sanfranmid"],
       SFR: ["reg"],
     },

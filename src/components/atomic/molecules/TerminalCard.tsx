@@ -35,7 +35,7 @@ export const TerminalCard: FC<Project> = (props) => {
       <div className="p-7">
         <div className="relative">
           <div className="absolute inset-0 translate-x-3 translate-y-3 rounded-3xl bg-yellow" />
-          <div className="relative flex flex-col overflow-hidden rounded-3xl border-4 border-satBlack bg-white">
+          <div className="relative flex flex-col overflow-hidden rounded-3xl border-4 border-satBlack bg-offWhite text-offBlack">
             <div className="bg-satBlack">
               {props.youtube ? (
                 <div

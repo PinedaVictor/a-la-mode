@@ -37,7 +37,6 @@ export const Footer: React.FC = () => {
             <ul className="leading-loose">
               <Link to="/"><li>home</li></Link>
               <Link to="/building"><li>building</li></Link>
-              <Link to="/travel"><li>travel</li></Link>
               <Link to="/travel-guides"><li>travel guides</li></Link>
               {/* <Link to="/projects"><li>Projects</li></Link>
               <Link to="/references"><li>References</li></Link> */}

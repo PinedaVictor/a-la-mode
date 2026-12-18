@@ -7,7 +7,7 @@ type SpaceProps = {
 export const Spacer: React.FC<SpaceProps> = (props) => {
   return (
     <>
-      <section className={" bg-offWhite w-screen overflow-hidden pt-16 pb-1"}>
+      <section className={" w-screen overflow-hidden pt-16 pb-1"}>
         {props.children}
       </section>
     </>

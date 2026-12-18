@@ -39,6 +39,8 @@ export const ArtPiece: React.FC<ArtPieceProps> = (props) => {
           <img
             src={props.imageURL}
             alt={props.altText}
+            loading="lazy"
+            decoding="async"
             className={props.aspectClassName ? "h-full w-full object-cover" : undefined}
           />
         </picture>

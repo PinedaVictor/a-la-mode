@@ -13,9 +13,9 @@ export const PageWrapper: FC<ReactChildren> = (props) => {
         {props.children}
         {/* On every page so each one links to the others in its HTML (the
             drawer menu only renders its links while open). */}
-        <div className="clear-both h-16 bg-offWhite" />
+        <div className="clear-both h-16" />
         <Footer />
-        <div className=" h-16 bg-offWhite" />
+        <div className=" h-16" />
         <div className=" text-sm font-BN bg-orange text-center text-offWhite ">
           &copy; Dreamlike Digital. All Rights Reserved
         </div>
