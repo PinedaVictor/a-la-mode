@@ -1,0 +1,219 @@
+{
+  "slug": "villa-de-leyva-colombia",
+  "title": "7 Nights in Villa de Leyva, Colombia",
+  "seoTitle": "Villa de Leyva, Colombia: Real Costs & Honest Ratings (2026)",
+  "seoDescription": "What 7 nights in Villa de Leyva really cost: bus from Bogotá, where to eat, Pozos Azules on horseback, ATVs, Ráquira and Pueblo de Barro, rated.",
+  "tagline": "Real costs, honest ratings, and where I'd eat. Not everything gets a 10.",
+  "place": "Villa de Leyva, Colombia",
+  "tags": [
+    "Colombia",
+    "Villa de Leyva",
+    "Boyacá"
+  ],
+  "date": "2026-12-10",
+  "cover": {
+    "src": "cover.jpg",
+    "alt": "7 Nights in Villa de Leyva guide cover: a colorful street in Ráquira"
+  },
+  "coverDesign": {
+    "photo": "cover-photo.jpg",
+    "kicker": "7 nights in",
+    "place": "Villa de Leyva",
+    "sub": "Colombia · real costs + honest ratings",
+    "credit": "Ráquira, a day trip from Villa de Leyva"
+  },
+  "heroImage": {
+    "src": "hero.jpg",
+    "alt": "Victor in front of a white colonial church in Villa de Leyva"
+  },
+  "costHeadline": "~$720–800 for 7 nights, all in",
+  "video": {
+    "id": "ua5ar1Yj9rs",
+    "title": "7 Nights in Villa de Leyva, Colombia | Full Price Breakdown"
+  },
+  "relatedVideos": [
+    {
+      "id": "og3Ow7ZGaPk",
+      "label": "The full horseback ride to Pozos Azules (POV)"
+    },
+    {
+      "id": "tM-VRQV_Lpk",
+      "label": "The full ATV ride in 4K (POV)"
+    }
+  ],
+  "intro": [
+    "I spent seven nights in Villa de Leyva, a colonial town about three and a half hours from Bogotá, and rated everything I did.",
+    "Here's where I'd eat, what's worth your time, and exactly what the whole trip cost me, per person."
+  ],
+  "sections": [
+    {
+      "heading": "Getting there",
+      "intro": "Take the bus from Bogotá's bus terminal. It's about 3.5 hours and goes by fast: farms, cows, mountains. A taxi from the Villa de Leyva terminal to your stay is quick and cheap.",
+      "costs": [
+        {
+          "label": "Bus Bogotá → Villa de Leyva",
+          "amount": "49,000 COP one way"
+        },
+        {
+          "label": "Taxi terminal → your stay",
+          "amount": "15,000–20,000 COP"
+        }
+      ],
+      "image": {
+        "src": "horse.jpg",
+        "alt": "Meeting my horse before the ride to Pozos Azules"
+      }
+    },
+    {
+      "heading": "Where to eat",
+      "intro": "There are a ton of traditional spots here, and they're all within a few blocks of the Plaza Mayor. Food ran me 45,000–65,000 COP a day.",
+      "items": [
+        {
+          "name": "El Patio",
+          "tag": "My #1",
+          "body": "Order the churrasco. Honestly, anything with meat here is good. Best meal of the trip.",
+          "image": {
+            "src": "steak.jpg",
+            "alt": "Churrasco steak with potatoes at El Patio"
+          },
+          "mapsQuery": "El Patio Villa de Leyva"
+        },
+        {
+          "name": "La Galleta Pastelería Café",
+          "tag": "Dessert",
+          "body": "Get the milhoja with a hot chocolate, and put cheese in the hot chocolate. Trust me.",
+          "image": {
+            "src": "milhoja.jpg",
+            "alt": "Milhoja dessert at La Galleta"
+          },
+          "mapsQuery": "La Galleta Pastelería Café Villa de Leyva"
+        },
+        {
+          "name": "Coyote",
+          "tag": "Honorable mention",
+          "body": "Solid, easy pick close to the plaza.",
+          "mapsQuery": "Coyote Villa de Leyva"
+        },
+        {
+          "name": "La Porkcheta",
+          "tag": "Honorable mention",
+          "body": "Another good one a couple of blocks from the plaza.",
+          "mapsQuery": "La Porkcheta Villa de Leyva"
+        }
+      ]
+    },
+    {
+      "heading": "What to do (rated)",
+      "items": [
+        {
+          "name": "Horseback ride to Pozos Azules",
+          "rating": 10,
+          "price": "75,000 COP (~$21)",
+          "body": "A 3-hour round trip out to the blue lagoons. Challenging but fun, and my favorite thing on the trip. The minerals are what make the water that blue. Groups get a discount.",
+          "image": {
+            "src": "lagoon.jpg",
+            "alt": "Turquoise lagoon at Pozos Azules seen from a wooden deck"
+          }
+        },
+        {
+          "name": "ATV ride",
+          "rating": 7,
+          "price": "80,000–90,000 COP (~$23–26)",
+          "body": "Fun if you've never ridden an ATV, but it's on a laid-out track, not a trail, so experienced riders may get bored. The tour also stops at a lagoon, so you'll see blue water either way.",
+          "image": {
+            "src": "atvlagoon.jpg",
+            "alt": "Green lagoon on the ATV route"
+          }
+        },
+        {
+          "name": "Ráquira + Pueblo de Barro day trip",
+          "rating": 10,
+          "price": "225,000 COP pp package (with the ATV) + 20,000 COP entry",
+          "body": "Ráquira is the most colorful pueblo I've seen in Colombia: artsy, full of souvenirs. Pueblo de Barro is a town made entirely of clay, with a rainbow slide and a giant clay hand over the valley. Entry is paid at the door, it's not in the package. Bring cash.",
+          "image": {
+            "src": "claywhand.jpg",
+            "alt": "Giant clay hand overlooking the valley at Pueblo de Barro"
+          }
+        },
+        {
+          "name": "Tagua carving in Tinjacá",
+          "price": "Free",
+          "body": "A quick stop on the way back from Ráquira to watch tagua nut carving."
+        },
+        {
+          "name": "Plaza Mayor",
+          "price": "Free",
+          "body": "One of the biggest plazas in Colombia and the iconic shot of the town. Go at golden hour."
+        }
+      ]
+    }
+  ],
+  "costBreakdown": {
+    "heading": "What the whole trip cost",
+    "basis": "1 person, 7 nights, what I paid in December 2026. USD at about 3,500 COP.",
+    "rows": [
+      {
+        "label": "Bus Bogotá ↔ Villa de Leyva",
+        "amount": "98,000 COP",
+        "usd": "~$28"
+      },
+      {
+        "label": "Taxi terminal ↔ stay",
+        "amount": "35,000 COP",
+        "usd": "~$10"
+      },
+      {
+        "label": "Airbnb, 7 nights (farm stay)",
+        "amount": "1,745,000 COP",
+        "usd": "$498.66"
+      },
+      {
+        "label": "Horseback to Pozos Azules",
+        "amount": "75,000 COP",
+        "usd": "~$21"
+      },
+      {
+        "label": "Tour package (ATV + Ráquira + Pueblo de Barro)",
+        "amount": "225,000 COP",
+        "usd": "~$64"
+      },
+      {
+        "label": "Pueblo de Barro entry",
+        "amount": "20,000 COP",
+        "usd": "~$6"
+      },
+      {
+        "label": "Food (45–65k/day × 7)",
+        "amount": "385,000 COP",
+        "usd": "~$110"
+      }
+    ],
+    "total": {
+      "amount": "~2.5–2.8M COP",
+      "usd": "~$720–800"
+    },
+    "note": "About 70% of that was the Airbnb. Everything else was roughly 840,000 COP (~$240). Pick a ~$40/night stay and you're closer to $500–600 for the week."
+  },
+  "tips": [
+    "3–4 days is enough to do everything here.",
+    "Bring cash for the pueblos. Pueblo de Barro's entry is paid at the door."
+  ],
+  "beehiiv": {
+    "title": "7 Nights in Villa de Leyva, Colombia",
+    "subtitle": "Real costs, honest ratings, and where I'd eat. Not everything gets a 10.",
+    "emailSubject": "What 7 nights in Villa de Leyva actually cost me",
+    "previewText": "The 10/10s, the 7/10, and one total at the end.",
+    "replyPrompt": "Would you have given the ATVs a 7 or a 10? Hit reply, I read every one.",
+    "hostedImages": {
+      "hero.jpg": "https://media.beehiiv.com/uploads/asset/file/95d34d35-df0f-4a2b-b96d-7a97a40c848b/villa-de-leyva-hero.jpg",
+      "steak.jpg": "https://media.beehiiv.com/uploads/asset/file/9a0b5ffc-8367-470e-af6e-685a80fabbf4/villa-de-leyva-steak.jpg",
+      "milhoja.jpg": "https://media.beehiiv.com/uploads/asset/file/fc957034-bb41-429c-975f-702bd1dee034/villa-de-leyva-milhoja.jpg",
+      "lagoon.jpg": "https://media.beehiiv.com/uploads/asset/file/244e9a46-c3a7-463f-995e-f995ba6defc6/villa-de-leyva-lagoon.jpg",
+      "atvlagoon.jpg": "https://media.beehiiv.com/uploads/asset/file/b8d0518f-d308-4e6f-95ac-bddacea580c6/villa-de-leyva-atvlagoon.jpg",
+      "raquira.jpg": "https://media.beehiiv.com/uploads/asset/file/3861a256-2fba-4120-ad54-bab31ca772a3/villa-de-leyva-raquira.jpg",
+      "claywhand.jpg": "https://media.beehiiv.com/uploads/asset/file/9e39a10a-52ad-471e-b3b5-3c3ee6908c06/villa-de-leyva-claywhand.jpg",
+      "horse.jpg": "https://media.beehiiv.com/uploads/asset/file/1a7a7e24-966f-4bf6-9c80-1366e134081c/villa-de-leyva-horse.jpg",
+      "slide.jpg": "https://media.beehiiv.com/uploads/asset/file/6c2281e1-4226-44b9-bf43-5802f66bd7f8/villa-de-leyva-slide.jpg"
+    }
+  }
+}

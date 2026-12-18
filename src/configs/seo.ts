@@ -11,6 +11,10 @@ export type RouteSeo = {
   path: string;
   title: string;
   description: string;
+  // Absolute URL for og:image; the site default when left out.
+  image?: string;
+  // Extra JSON-LD for the page (e.g. an Article for a guide).
+  jsonLd?: object;
 };
 
 export const seoRoutes: RouteSeo[] = [
@@ -46,14 +50,50 @@ export const seoRoutes: RouteSeo[] = [
   },
   {
     path: "/travel-guides",
-    title: "Free Travel Guides: Iraq, Taiwan & Japan | Victor Pineda",
+    title: "Travel Guides That Scare Your Mom | Victor Pineda",
     description:
-      "Free downloadable itineraries from my trips to Iraq, Taiwan, and Japan, with day-by-day routes, tips, and cost breakdowns for most trips."
+      "Free travel guides from trips I've actually taken: Iraq, Taiwan, Japan and Colombia, with real costs, honest ratings, and where I'd eat."
   }
 ];
 
 export const canonicalUrl = (path: string) =>
   path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`;
+
+// The fields of a guide (src/content/guides/*.json) that its SEO needs. Kept
+// structural so scripts/prerender.mjs can pass plain parsed JSON.
+type GuideSeoInput = {
+  slug: string;
+  title: string;
+  seoTitle: string;
+  seoDescription: string;
+  date: string;
+  place: string;
+  cover: { src: string };
+  heroImage?: { src: string };
+};
+
+export const guidePath = (slug: string) => `/travel-guides/${slug}`;
+
+export const guideSeo = (guide: GuideSeoInput): RouteSeo => {
+  const image = `${SITE_URL}/guides/${guide.slug}/${(guide.heroImage ?? guide.cover).src}`;
+  return {
+    path: guidePath(guide.slug),
+    title: guide.seoTitle,
+    description: guide.seoDescription,
+    image,
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: guide.title,
+      description: guide.seoDescription,
+      image,
+      datePublished: guide.date,
+      author: { "@type": "Person", name: SITE_NAME, url: `${SITE_URL}/` },
+      contentLocation: { "@type": "Place", name: guide.place },
+      mainEntityOfPage: canonicalUrl(guidePath(guide.slug))
+    }
+  };
+};
 
 // Unknown paths render the NotFound page; dist/404.html is prerendered from it.
 export const notFoundSeo: RouteSeo = {

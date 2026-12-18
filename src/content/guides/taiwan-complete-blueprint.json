@@ -1,0 +1,208 @@
+{
+  "slug": "taiwan-complete-blueprint",
+  "title": "Taiwan Complete Blueprint",
+  "seoTitle": "Taiwan Travel Guide: 5-City Loop With Real Costs",
+  "seoDescription": "Taipei, Hualien, Kenting, Tainan and Taichung: the hostels, night markets, food and real prices from my loop around Taiwan.",
+  "tagline": "The 5-city loop around the island: where to stay, eat, and what it costs.",
+  "place": "Taiwan",
+  "tags": ["Taiwan", "Taipei", "Hualien", "Kenting", "Tainan", "Taichung"],
+  "date": "2026-08-01",
+  "cover": { "src": "cover.jpg", "alt": "Taiwan Complete Blueprint guide cover: a Taipei street at night" },
+  "costHeadline": "Hostels from ~$28/night, food ~$20–40/day",
+  "video": { "id": "Ti4dY9tbN7A", "title": "How I Traveled All of Taiwan (It's Easier Than You Think)" },
+  "relatedVideos": [
+    { "id": "HV2T5lMUfTA", "label": "The only 2 things you need to do in Hualien" },
+    { "id": "FxissA1nuLo", "label": "Riding ATVs in Hualien (full ride)" }
+  ],
+  "intro": [
+    "Traveling Taiwan is easier than you think. This is the loop I did around the island: Taipei, Hualien, Kenting, Tainan and Taichung.",
+    "For every stop: where I stayed, what I ate, what's worth doing, and what it cost."
+  ],
+  "sections": [
+    {
+      "heading": "Taipei",
+      "image": { "src": "noodles.jpg", "alt": "Beef noodle soup at Lao Shan Dong in Taipei" },
+      "items": [
+        {
+          "name": "Meander Hostel",
+          "tag": "Stay · extroverts",
+          "price": "$32–55/night",
+          "body": "Best if you want to socialize: clean rooms and a big communal lobby. Has female-only dorms.",
+          "mapsQuery": "Meander Taipei Hostel"
+        },
+        {
+          "name": "Sundaily Hostel",
+          "tag": "Stay · introverts",
+          "price": "$28–35/night",
+          "body": "Quieter, in a great central area. Also has female-only dorms.",
+          "mapsQuery": "Sundaily Hostel Taipei"
+        },
+        {
+          "name": "Lao Shan Dong Homemade Noodles",
+          "tag": "Eat",
+          "body": "Michelin-recommended spot in the Ximending walking district. Order the traditional Taiwanese beef noodle soup with a side of dumplings.",
+          "image": { "src": "laoshan.jpg", "alt": "Lao Shan Dong Homemade Noodles sign" },
+          "mapsQuery": "Lao Shan Dong Homemade Noodles Ximending"
+        },
+        {
+          "name": "Brown sugar boba in Ximending",
+          "tag": "Drink",
+          "body": "Brown sugar boba topped with torched caramelized sugar. Smooth, creamy, and not too sweet.",
+          "image": { "src": "boba.jpg", "alt": "Brown sugar boba with torched sugar on top" }
+        },
+        {
+          "name": "Raohe Street Night Market",
+          "tag": "Night market",
+          "body": "Famous for local street treats, including the peanut ice cream roll.",
+          "image": { "src": "raohe.jpg", "alt": "Raohe Street Night Market entrance sign" },
+          "mapsQuery": "Raohe Street Night Market"
+        },
+        {
+          "name": "Shilin Night Market",
+          "tag": "Night market",
+          "body": "Great food, a local vibe, and arts and crafts stalls for souvenirs.",
+          "mapsQuery": "Shilin Night Market"
+        },
+        {
+          "name": "Peanut ice cream roll",
+          "tag": "Must-try dessert",
+          "body": "A soft wrap filled with shaved peanut brittle, ice cream, and fresh cilantro. Sweet and savory at the same time.",
+          "image": { "src": "peanut-roll.jpg", "alt": "Peanut ice cream roll held up at a night market" }
+        },
+        {
+          "name": "Chiang Kai-shek Memorial Hall",
+          "tag": "Do",
+          "price": "Free",
+          "body": "Huge structures and manicured gardens, good for a walk, a run, or a picnic. The changing of the guard happens every hour on the hour.",
+          "image": { "src": "memorial.jpg", "alt": "Chiang Kai-shek Memorial Hall grounds" },
+          "mapsQuery": "Chiang Kai-shek Memorial Hall"
+        }
+      ]
+    },
+    {
+      "heading": "Hualien",
+      "kicker": "Scenic train from Taipei along the coast",
+      "image": { "src": "taroko.jpg", "alt": "Pagoda on a cliff in Taroko Gorge" },
+      "items": [
+        {
+          "name": "Dumbo Hostel",
+          "tag": "Stay",
+          "price": "$28–40/night",
+          "body": "Clean rooms and friendly staff.",
+          "mapsQuery": "Dumbo Hostel Hualien"
+        },
+        {
+          "name": "Beach ATV ride",
+          "tag": "Do",
+          "price": "$17.24",
+          "body": "ATVs along the beach, with whale watching on the same coast depending on the season.",
+          "image": { "src": "atv.jpg", "alt": "Riding ATVs on the beach in Hualien" }
+        },
+        {
+          "name": "Taroko Gorge",
+          "tag": "Do",
+          "body": "World-famous national park with huge gorge scenery and hiking trails."
+        }
+      ]
+    },
+    {
+      "heading": "Kenting",
+      "kicker": "Coastal train plus a local bus to get here",
+      "image": { "src": "kenting-sunset.jpg", "alt": "Sunset over the water in Kenting" },
+      "items": [
+        {
+          "name": "Baishawan Beach",
+          "tag": "Do",
+          "price": "Free (gas or an Uber to get there)",
+          "body": "Relaxing beach with clear blue water and white sand.",
+          "mapsQuery": "Baishawan Beach Kenting"
+        },
+        {
+          "name": "Kenting Night Market",
+          "tag": "Eat + drink",
+          "body": "High-energy market along the main strip with great food stalls and open-air bars.",
+          "image": { "src": "kenting-night-market.jpg", "alt": "Kenting Night Market stalls at night" },
+          "mapsQuery": "Kenting Night Market"
+        },
+        {
+          "name": "Explore by scooter",
+          "tag": "Getting around",
+          "price": "$15–25/day",
+          "body": "The best way to see the national park and coastal roads on your own. Expect a higher deposit without an IDP.",
+          "image": { "src": "scooter.jpg", "alt": "Coastal road lined with palm trees, shot from a scooter" }
+        }
+      ]
+    },
+    {
+      "heading": "Tainan",
+      "kicker": "Underrated",
+      "items": [
+        {
+          "name": "Hope Hotel",
+          "tag": "Stay",
+          "price": "$35–55/night",
+          "body": "Clean, large rooms with comfortable beds.",
+          "mapsQuery": "Hope Hotel Tainan Minsheng"
+        },
+        {
+          "name": "DaDong Night Market",
+          "tag": "Night market",
+          "body": "Top-tier night market packed with local food, including peanut ice cream roll vendors.",
+          "image": { "src": "dadong.jpg", "alt": "DaDong Night Market sign lit up at night" },
+          "mapsQuery": "DaDong Night Market Tainan"
+        },
+        {
+          "name": "Shennong Street",
+          "tag": "Nightlife",
+          "body": "Historic alley lined with themed bars and craft beer. Look for the speakeasy whose entrance is hidden in a full-length wall panel.",
+          "mapsQuery": "Shennong Street Tainan"
+        }
+      ]
+    },
+    {
+      "heading": "Taichung",
+      "items": [
+        {
+          "name": "Modern Inn Hotel",
+          "tag": "Stay",
+          "price": "$20–30/night",
+          "body": "Where I stayed in Taichung.",
+          "mapsQuery": "Modern Inn Hotel Taichung"
+        },
+        {
+          "name": "Taichung Park",
+          "tag": "Do",
+          "price": "Free",
+          "body": "Green space for picnics, walks, or a run. There's a running track outside the park grounds."
+        },
+        {
+          "name": "Taichung Second Market",
+          "tag": "Eat",
+          "body": "Huge historic indoor market, walking distance from the main station.",
+          "mapsQuery": "Taichung Second Market"
+        }
+      ]
+    }
+  ],
+  "costBreakdown": {
+    "heading": "What it cost",
+    "basis": "Per person, in USD.",
+    "rows": [
+      { "region": "Taipei", "label": "Meander Hostel", "amount": "$32–55/night" },
+      { "region": "Taipei", "label": "Sundaily Hostel", "amount": "$28–35/night" },
+      { "region": "Taipei", "label": "Daily food & drinks", "amount": "$20–30" },
+      { "region": "Hualien", "label": "Train from Taipei", "amount": "$13–21" },
+      { "region": "Hualien", "label": "Dumbo Hostel", "amount": "$28–40/night" },
+      { "region": "Hualien", "label": "ATV beach ride", "amount": "$17.24" },
+      { "region": "Kenting", "label": "Train from Hualien", "amount": "$15–25" },
+      { "region": "Kenting", "label": "Hotel", "amount": "$50–60/night" },
+      { "region": "Kenting", "label": "Scooter rental", "amount": "$15–25/day" },
+      { "region": "Kenting", "label": "Beach", "amount": "Free" },
+      { "region": "Tainan", "label": "Hope Hotel", "amount": "$35–55/night" },
+      { "region": "Tainan", "label": "Food & drinks", "amount": "$25–40/day" },
+      { "region": "Taichung", "label": "Modern Inn Hotel", "amount": "$20–30/night" },
+      { "region": "Taichung", "label": "Night markets", "amount": "$15–25" },
+      { "region": "Taichung", "label": "Taichung Park", "amount": "Free" }
+    ]
+  }
+}

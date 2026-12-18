@@ -1,50 +1,21 @@
-import { type FC, useEffect, useRef } from "react";
-import { ClerkProvider, useUser, UserButton } from "@clerk/react";
-import { getApp } from "firebase/app";
-import { getAnalytics, logEvent } from "firebase/analytics";
+import { type FC } from "react";
 import { PageWrapper } from "../components/atomic/templates/PageWrapper";
-import { ItineraryDownloads } from "../components/atomic/organisms/ItineraryDownloads";
-import { itinerariesConfig } from "../configs/itineraries";
+import { GuideCard } from "../components/atomic/molecules/GuideCard";
+import { GuideSignup } from "../components/atomic/molecules/GuideSignup";
+import { ChatWithMeCTA } from "../components/atomic/molecules/ChatWithMeCTA";
 import { H1, Spacer } from "../components/elements";
 import { SpacerSummary } from "../components/atomic/atoms/SpacerSummary";
-import { ExternalLink } from "../components/atomic/atoms";
-import { ChatWithMeCTA } from "../components/atomic/molecules/ChatWithMeCTA";
+import { guides } from "../configs/guides";
 
-// Requires Clerk sign-in (Google/Microsoft only, configured in the Clerk
-// Dashboard) before itineraries unlock. Flip to false to bypass the gate
-// for design/testing.
-const GATE_ENABLED = true;
-
-const TravelGuidesContent: FC = () => {
-  const { isLoaded, isSignedIn } = useUser();
-  const unlocked = GATE_ENABLED ? Boolean(isSignedIn) : true;
-  const hasLoggedUnlock = useRef(false);
-
-  useEffect(() => {
-    if (isSignedIn && !hasLoggedUnlock.current) {
-      hasLoggedUnlock.current = true;
-      logEvent(getAnalytics(getApp()), "travel_guides_unlocked");
-    }
-  }, [isSignedIn]);
-
-  // Show the public (locked) view while Clerk loads, so crawlers, the
-  // prerenderer, and visitors who block Clerk never get an empty page.
-  if (!isLoaded || !unlocked) {
-    return (
-      <PageWrapper>
-        <ItineraryDownloads itineraries={itinerariesConfig} unlocked={false} />
-      </PageWrapper>
-    );
-  }
-
+// Every guide is a public page at /travel-guides/<slug>, built from
+// src/content/guides/*.json. Nothing here is gated: the email form is an
+// invitation to get the next one, and the guides themselves are what earns it.
+export const TravelGuidesPage: FC = () => {
   return (
     <PageWrapper>
-      <div className="pl-5 pr-5 pt-20 sm:pt-5 flex justify-end">
-        <UserButton />
-      </div>
       <Spacer>
         <div className="pl-5 pr-5 flex flex-wrap items-end gap-3">
-          <H1 heading="Travel Guides" />
+          <H1 heading="travel guides that scare your mom" />
           <div className="hidden sm:block -translate-y-3">
             <ChatWithMeCTA contentType="travel-guides-chat-cta" />
           </div>
@@ -52,28 +23,20 @@ const TravelGuidesContent: FC = () => {
       </Spacer>
       <SpacerSummary>
         {
-          "Itineraries from the trips on my channel. Routes, stops, and tips, ready to download."
+          "From trips I've actually taken: what it cost, what's worth it, and where I'd eat. Free to read, no sign-up."
         }
       </SpacerSummary>
       <div className="pr-5 pb-8 flex justify-end sm:hidden">
         <ChatWithMeCTA contentType="travel-guides-chat-cta" />
       </div>
-      <ItineraryDownloads itineraries={itinerariesConfig} unlocked={true} />
-      <div className="flex justify-center pb-10">
-        <ExternalLink link="https://buymeacoffee.com/victorpineda">
-          <div className="border-2 rounded-md border-grey px-5 py-3 text-center font-SFR">
-            Found these guides helpful? Buy me a coffee ☕
-          </div>
-        </ExternalLink>
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-5 sm:grid-cols-2 lg:grid-cols-3">
+        {guides.map((g) => (
+          <GuideCard key={g.slug} guide={g} />
+        ))}
+      </div>
+      <div className="mx-auto max-w-3xl px-5">
+        <GuideSignup />
       </div>
     </PageWrapper>
-  );
-};
-
-export const TravelGuidesPage: FC = () => {
-  return (
-    <ClerkProvider publishableKey={import.meta.env.VITE_CLERK_PUBLISHABLE_KEY}>
-      <TravelGuidesContent />
-    </ClerkProvider>
   );
 };
