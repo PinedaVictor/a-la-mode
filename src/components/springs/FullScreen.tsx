@@ -27,13 +27,13 @@ export const FullScreen: React.FC<FullScreenProps> = (props) => {
           controlVar && (
             <animated.div
               style={style}
-              className={" z-[60]  h-full w-full bg-offWhite fixed pr-8"}
+              className={" z-[60]  h-full w-full bg-offBlack text-offWhite fixed pr-8"}
             >
               <div>{props.children}</div>
               <div className=" p-7">
                 <button
                   onClick={props.toggle}
-                  className="float-right text-offBlack font-[Tommy] border-solid border-4 rounded-full h-16 w-16 text-2xl"
+                  className="float-right text-offWhite font-[Tommy] border-solid border-4 rounded-full h-16 w-16 text-2xl"
                 >
                   X
                 </button>

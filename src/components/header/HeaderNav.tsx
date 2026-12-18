@@ -13,7 +13,7 @@ export const HeaderNav: React.FC = () => {
       <Drawer isOpen={menuOpen} toggle={() => toggleMenu(!menuOpen)} />
       <FullScreen isOpen={contact} toggle={toggleContact} color="blue">
         <div className=" w-screen flex align-middle justify-center">
-          <div className=" bg-offWhite w-80 pt-9">
+          <div className=" bg-offWhite text-offBlack w-80 pt-9">
             <ContactForm />
           </div>
         </div>

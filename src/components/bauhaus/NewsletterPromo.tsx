@@ -7,7 +7,6 @@ import { useContactModal } from "../header/ContactModalContext";
 import { useScrollReveal } from "../header/ScrollRevealContext";
 import { NewsletterEmbed } from "../atomic/molecules/NewsletterEmbed";
 import stampPhoto from "../../assets/images/hero-images/IMG_1335.webp";
-import { RisoHeading } from "./RisoHeading";
 import { Stamp } from "./Stamp";
 import { Postmark } from "./Postmark";
 import { HandArrow } from "./HandArrow";
@@ -61,39 +60,52 @@ export const NewsletterPromo: FC = () => {
       <section
         id="newsletter"
         aria-labelledby="newsletter-heading"
-        className="mx-auto max-w-xl scroll-mt-20"
+        className="scroll-mt-20"
       >
-        <RisoHeading
-          as="p"
-          text="letters from somewhere."
-          size="text-5xl sm:text-6xl xl:text-7xl"
-          className="pr-6"
-        />
+        <p className="font-BR text-5xl lowercase leading-[0.85] text-offWhite sm:text-6xl xl:text-7xl">
+          letters from somewhere<span className="text-red">.</span>
+        </p>
         <h2
           id="newsletter-heading"
-          className="mt-5 font-SFR text-lg lowercase text-offBlack"
+          className="mt-5 font-SFR text-lg lowercase text-offWhite/80"
         >
           the newsletter:{" "}
-          <span className="font-SFM">travel guides that scare your mom</span>
+          <span className="font-SFM text-offWhite">
+            travel guides that scare your mom
+          </span>
         </h2>
 
-        {/* The envelope: airmail stripes around a sheet of cream paper. It
-            lands slightly crooked, like it was dropped on the desk. */}
+        {/* The envelope, landscape: airmail stripes around a sheet of cream
+            paper. On wide screens its left end slides under the photo
+            carousel (Home.tsx stacks the carousel above it), so the
+            content is padded in past the covered strip. */}
         <div
           ref={letterRef}
-          className={`airmail relative mt-8 p-[10px] shadow-[0_18px_40px_-12px_rgba(27,27,27,0.45)] motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out ${
+          className={`airmail relative mt-8 p-[10px] shadow-[0_18px_40px_-12px_rgba(0,0,0,0.7)] lg:-ml-40 motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out ${
             inView
-              ? "sm:-rotate-1"
-              : "motion-safe:translate-y-6 motion-safe:rotate-2"
+              ? "sm:rotate-1"
+              : "motion-safe:translate-y-6 motion-safe:-rotate-1"
           }`}
         >
-          <div className="paper relative px-5 pt-6 pb-6 sm:px-8 sm:pt-8">
-            {/* top row: airmail sticker left, stamp + postmark right */}
-            <div className="flex items-start justify-between gap-4">
-              <p className="mt-1 inline-block bg-blue px-2 py-1 font-SFM text-xs lowercase tracking-[0.2em] text-offWhite">
-                par avion · by air mail
-              </p>
-              <div className="relative mr-2 shrink-0">
+          <div className="paper relative px-5 pt-6 pb-6 sm:px-8 sm:pt-8 lg:pl-36">
+            <div className="flex flex-col-reverse gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
+              {/* the letter */}
+              <div className="max-w-sm font-SFR text-base lowercase leading-relaxed text-offBlack sm:text-lg">
+                <p className="inline-block bg-blue px-2 py-1 font-SFM text-xs tracking-[0.2em] text-offWhite">
+                  par avion · by air mail
+                </p>
+                <p className="mt-5">hola,</p>
+                <p className="mt-2">
+                  one email every time i get back from somewhere: what it
+                  actually cost, what was worth it, what wasn't, and where
+                  i'd eat again.
+                </p>
+                <p className="mt-2">no spam. unsubscribe whenever.</p>
+                <p className="mt-3 font-BR text-3xl leading-none">— v.</p>
+              </div>
+
+              {/* stamp + postmark, top right like a real envelope */}
+              <div className="relative mr-2 shrink-0 self-end sm:self-auto">
                 <Stamp className="h-28 w-[5.5rem] rotate-3 sm:h-32 sm:w-24">
                   <img
                     src={stampPhoto}
@@ -109,25 +121,13 @@ export const NewsletterPromo: FC = () => {
                   ring="travel guides that scare your mom · "
                   center="2026"
                   sub="by air"
-                  className="absolute -left-24 top-8 w-52 -rotate-12 text-red sm:-left-28 sm:w-60"
+                  className="absolute -left-24 top-12 w-52 -rotate-12 text-red sm:-left-28 sm:w-60"
                 />
               </div>
             </div>
 
-            {/* the letter */}
-            <div className="mt-6 max-w-sm font-SFR text-lg lowercase leading-relaxed text-offBlack">
-              <p>hola,</p>
-              <p className="mt-3">
-                one email every time i get back from somewhere: what it
-                actually cost, what was worth it, what wasn't, and where i'd
-                eat again.
-              </p>
-              <p className="mt-3">no spam. unsubscribe whenever.</p>
-              <p className="mt-4 font-BR text-3xl leading-none">— v.</p>
-            </div>
-
             {/* the address block is where the signup form goes */}
-            <div className="relative mt-8">
+            <div className="relative mt-6">
               <div className="flex items-center gap-3">
                 <p className="font-SFM text-sm lowercase tracking-[0.2em] text-offBlack/70">
                   deliver to

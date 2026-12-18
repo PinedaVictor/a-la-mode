@@ -40,7 +40,7 @@ export const Header: React.FC<HeaderProps> = (props) => {
 
   return (
     <>
-      <header className="bg-offWhite w-screen h-14 sticky top-0 z-40 pt-2 align-middle items-center">
+      <header className="bg-offBlack text-offWhite w-screen h-14 sticky top-0 z-40 pt-2 align-middle items-center">
         {/* <div className=" absolute left-1 flex pl-3">
           <Link to={"/"}>
             <Avatar img={vic} imgAltText="Victor Pineda - home" />
@@ -69,7 +69,7 @@ export const Header: React.FC<HeaderProps> = (props) => {
         {/* Mobile: L-shaped nav so this cluster doesn't bleed into the hero
             intro chip - youtube + chat sit in a row, menu drops below chat. */}
         <div className="flex sm:hidden flex-col items-end gap-2 absolute right-3 top-2">
-          <div className="flex flex-row items-center bg-offWhite rounded-full shadow-sm px-2 py-1">
+          <div className="flex flex-row items-center bg-offBlack/90 ring-1 ring-offWhite/15 rounded-full shadow-sm px-2 py-1">
             <ExternalLink link="https://www.youtube.com/@vicblvd">
               <YouTubeIcon />
             </ExternalLink>
@@ -82,7 +82,7 @@ export const Header: React.FC<HeaderProps> = (props) => {
             </animated.button>
           </div>
           <div
-            className="flex flex-row bg-offWhite rounded-full shadow-sm p-1"
+            className="flex flex-row bg-offBlack/90 ring-1 ring-offWhite/15 rounded-full shadow-sm p-1"
             onClick={props.toggleNav}
           >
             <MenuIcon />

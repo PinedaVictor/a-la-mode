@@ -15,10 +15,10 @@ const track = (contentType: string) =>
 export const SignOff: FC = () => (
   <section className="mx-auto mt-28 flex w-full max-w-6xl flex-col gap-10 px-6 pb-10 md:flex-row md:items-center md:justify-between md:px-10">
     <div>
-      <p className="font-SFR text-xl lowercase text-offBlack">
+      <p className="font-SFR text-xl lowercase text-offWhite">
         go somewhere. i'll show you how.
       </p>
-      <p className="mt-2 font-BR text-7xl leading-none text-offBlack md:text-8xl">
+      <p className="mt-2 font-BR text-7xl leading-none text-offWhite md:text-8xl">
         — v.
       </p>
     </div>
@@ -33,7 +33,7 @@ export const SignOff: FC = () => (
             <span className="h-12 w-12 bg-blue" />
           </span>
         </Stamp>
-        <span className="mt-3 block font-BR text-xl lowercase text-offBlack">
+        <span className="mt-3 block font-BR text-xl lowercase text-offWhite">
           newsletter ↑
         </span>
       </a>
@@ -47,7 +47,7 @@ export const SignOff: FC = () => (
               <span className="ml-2 h-0 w-0 border-y-[24px] border-l-[38px] border-y-transparent border-l-offWhite" />
             </span>
           </Stamp>
-          <span className="mt-3 block font-BR text-xl lowercase text-offBlack">
+          <span className="mt-3 block font-BR text-xl lowercase text-offWhite">
             youtube →
           </span>
         </span>

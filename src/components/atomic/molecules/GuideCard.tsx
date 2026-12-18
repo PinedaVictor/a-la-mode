@@ -10,7 +10,7 @@ export const GuideCard: FC<{ guide: Guide }> = ({ guide }) => {
     <Link
       to="/travel-guides/$slug"
       params={{ slug: guide.slug }}
-      className="group flex flex-col overflow-hidden rounded-md bg-white shadow-sm ring-1 ring-grey transition hover:-translate-y-1 hover:shadow-md"
+      className="group flex flex-col overflow-hidden paper rounded-md shadow-[0_20px_40px_-18px_rgba(0,0,0,0.8)] transition hover:-translate-y-1 hover:shadow-md"
     >
       <div className="aspect-[4/5] overflow-hidden bg-grey">
         <img

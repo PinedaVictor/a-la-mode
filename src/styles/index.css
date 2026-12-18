@@ -2,8 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Site theme: off-white type on an off-black page. Light "objects"
+   (paper, cards, the contact form) set their own dark text. */
 body {
-  background-color: #ebf2fa;
+  background-color: #1b1b1b;
+  color: #ebf2fa;
+  color-scheme: dark;
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
     "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",

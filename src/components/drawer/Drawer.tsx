@@ -12,7 +12,7 @@ export const Drawer: React.FC<DrawerProps> = (props) => {
     <>
       <FullScreen toggle={props.toggle} isOpen={props.isOpen} color="blue">
         <nav className=" pt-20 text-right ">
-          <ul className=" font-[Tommy] text-offBlack text-6xl p-5">
+          <ul className=" font-[Tommy] text-offWhite text-6xl p-5">
             <AnimateNav>
               <Link
                 to="/"

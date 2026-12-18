@@ -30,13 +30,13 @@ const Photo: FC<{ guide: Guide; image: GuideImage; eager?: boolean }> = ({
 );
 
 const Item: FC<{ guide: Guide; item: GuideItem }> = ({ guide, item }) => (
-  <div className="border-t border-grey py-6 first:border-t-0">
+  <div className="border-t border-offWhite/15 py-6 first:border-t-0">
     {item.tag && (
       <p className="font-SFR text-xs uppercase tracking-widest text-orange">{item.tag}</p>
     )}
-    <h3 className="font-BN text-3xl leading-tight text-offBlack">{item.name}</h3>
+    <h3 className="font-BN text-3xl leading-tight text-offWhite">{item.name}</h3>
     {(item.rating !== undefined || item.price) && (
-      <p className="font-SFR text-sm font-bold text-offBlack">
+      <p className="font-SFR text-sm font-bold text-offWhite">
         {item.rating !== undefined && (
           <span className="mr-2 rounded bg-orange px-2 py-0.5 text-offWhite">
             {item.rating}/10
@@ -66,7 +66,7 @@ const Item: FC<{ guide: Guide; item: GuideItem }> = ({ guide, item }) => (
 
 const Section: FC<{ guide: Guide; section: GuideSection }> = ({ guide, section }) => (
   <section className="pt-10">
-    <h2 className="font-BN text-5xl leading-none text-offBlack">{section.heading}</h2>
+    <h2 className="font-BN text-5xl leading-none text-offWhite">{section.heading}</h2>
     {section.kicker && (
       <p className="mt-1 font-SFR text-sm uppercase tracking-widest text-orange">
         {section.kicker}
@@ -76,7 +76,7 @@ const Section: FC<{ guide: Guide; section: GuideSection }> = ({ guide, section }
     {section.costs && (
       <ul className="mt-3 font-SFR">
         {section.costs.map((c) => (
-          <li key={c.label} className="flex justify-between gap-4 border-b border-grey py-1">
+          <li key={c.label} className="flex justify-between gap-4 border-b border-offWhite/15 py-1">
             <span>{c.label}</span>
             <span className="font-bold">{c.amount}</span>
           </li>
@@ -135,10 +135,10 @@ const CostTable: FC<{ cost: NonNullable<Guide["costBreakdown"]> }> = ({ cost }) 
   }
   return (
     <section className="pt-10" id="costs">
-      <h2 className="font-BN text-5xl leading-none text-offBlack">
+      <h2 className="font-BN text-5xl leading-none text-offWhite">
         {cost.heading ?? "What it cost"}
       </h2>
-      {cost.basis && <p className="mt-2 font-SFR text-sm text-offBlack/70">{cost.basis}</p>}
+      {cost.basis && <p className="mt-2 font-SFR text-sm text-offWhite/70">{cost.basis}</p>}
       <table className="mt-4 w-full font-SFR text-sm sm:text-base">
         <tbody>
           {groups.map((g, i) => (
@@ -154,10 +154,10 @@ const CostTable: FC<{ cost: NonNullable<Guide["costBreakdown"]> }> = ({ cost }) 
                 </tr>
               )}
               {g.rows.map((r) => (
-                <tr key={r.label} className="border-b border-grey">
+                <tr key={r.label} className="border-b border-offWhite/15">
                   <td className="py-2 pr-3">{r.label}</td>
                   <td className="py-2 text-right font-bold">{r.amount}</td>
-                  {hasUsd && <td className="py-2 pl-3 text-right text-offBlack/70">{r.usd}</td>}
+                  {hasUsd && <td className="py-2 pl-3 text-right text-offWhite/70">{r.usd}</td>}
                 </tr>
               ))}
             </Fragment>
@@ -174,7 +174,7 @@ const CostTable: FC<{ cost: NonNullable<Guide["costBreakdown"]> }> = ({ cost }) 
         )}
       </table>
       {cost.note && (
-        <p className="mt-4 rounded-md bg-white p-4 font-SFR leading-relaxed ring-1 ring-grey">
+        <p className="mt-4 rounded-md bg-offWhite/5 p-4 font-SFR leading-relaxed ring-1 ring-offWhite/15">
           {cost.note}
         </p>
       )}
@@ -188,7 +188,7 @@ const GuideArticle: FC<{ guide: Guide }> = ({ guide }) => {
   const splitAt = Math.min(2, guide.sections.length);
   return (
     <PageWrapper>
-      <article className="mx-auto max-w-3xl px-5 pb-10 pt-24 text-offBlack sm:pt-10">
+      <article className="mx-auto max-w-3xl px-5 pb-10 pt-24 text-offWhite sm:pt-10">
         <p className="font-SFR text-sm">
           <Link to="/travel-guides" className="text-orange underline">
             ← All travel guides
