@@ -17,9 +17,3 @@ export type Project = {
   tags: string[];
 };
 
-export type TravelVideo = {
-  title: string;
-  videoId: string;
-  tags: string[];
-};
-

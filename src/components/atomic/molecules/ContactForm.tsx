@@ -115,7 +115,7 @@ export const ContactForm: React.FC = () => {
       </div>
       {!formSubmitted && (
         <div className="relative mb-8">
-          <div className="bg-iGrey text-offBlack rounded-2xl">
+          <div className="bg-iGreyDark text-offWhite rounded-2xl">
             <form
               id="contact-form"
               onSubmit={handleSubmit}
@@ -154,7 +154,7 @@ export const ContactForm: React.FC = () => {
             style={{
               borderLeft: "10px solid transparent",
               borderRight: "10px solid transparent",
-              borderTop: "12px solid #E5E5EA"
+              borderTop: "12px solid #3A3A3C"
             }}
           />
         </div>
@@ -166,7 +166,7 @@ export const ContactForm: React.FC = () => {
             form="contact-form"
             type="submit"
             disabled
-            className="inline-flex items-center gap-x-1.5 rounded-md bg-iGrey px-3 py-2 text-sm font-semibold text-white shadow-sm hover:enabled:bg-indigo-500 disabled:opacity-40 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-iBlue"
+            className="inline-flex items-center gap-x-1.5 rounded-md bg-iBlue px-3 py-2 text-sm font-semibold text-offWhite shadow-sm hover:enabled:opacity-90 disabled:opacity-40 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-iBlue"
           >
             Send
             <ArrowUpCircleIcon className="-mr-0.5 h-5 w-5" aria-hidden="true" />
@@ -175,10 +175,10 @@ export const ContactForm: React.FC = () => {
       )}
       {formSubmitted && (
         <div className="relative max-w-[240px] float-left clear-both mb-8">
-          <p className="text-xs text-offBlack/60 text-left pl-2 pb-1">
+          <p className="text-xs text-offWhite/60 text-left pl-2 pb-1">
             {userName}
           </p>
-          <div className="bg-iGrey text-offBlack rounded-2xl w-fit max-w-full mr-auto">
+          <div className="bg-iGreyDark text-offWhite rounded-2xl w-fit max-w-full mr-auto">
             <div className="pl-4 pt-2 pr-3 pb-2 break-words">
               <p>{userMessage}</p>
             </div>
@@ -188,24 +188,24 @@ export const ContactForm: React.FC = () => {
             style={{
               borderLeft: "10px solid transparent",
               borderRight: "10px solid transparent",
-              borderTop: "12px solid #E5E5EA"
+              borderTop: "12px solid #3A3A3C"
             }}
           />
         </div>
       )}
       {formSubmitted && !formSuccess && (
         <div className="flex justify-end clear-both pr-3 mb-8">
-          <div className="bg-iGrey rounded-2xl px-4 py-3 flex items-center gap-1">
+          <div className="bg-iGreyDark rounded-2xl px-4 py-3 flex items-center gap-1">
             <span
-              className="h-2 w-2 rounded-full bg-offBlack/50 animate-bounce"
+              className="h-2 w-2 rounded-full bg-offWhite/50 animate-bounce"
               style={{ animationDelay: "0ms" }}
             />
             <span
-              className="h-2 w-2 rounded-full bg-offBlack/50 animate-bounce"
+              className="h-2 w-2 rounded-full bg-offWhite/50 animate-bounce"
               style={{ animationDelay: "150ms" }}
             />
             <span
-              className="h-2 w-2 rounded-full bg-offBlack/50 animate-bounce"
+              className="h-2 w-2 rounded-full bg-offWhite/50 animate-bounce"
               style={{ animationDelay: "300ms" }}
             />
           </div>

@@ -13,7 +13,6 @@ import { createFileRoute } from '@tanstack/react-router'
 import { Route as rootRouteImport } from './routes/__root'
 
 const TravelGuidesLazyRouteImport = createFileRoute('/travel-guides')()
-const TravelLazyRouteImport = createFileRoute('/travel')()
 const ReferencesLazyRouteImport = createFileRoute('/references')()
 const ProjectsLazyRouteImport = createFileRoute('/projects')()
 const BuildingLazyRouteImport = createFileRoute('/building')()
@@ -27,11 +26,6 @@ const TravelGuidesLazyRoute = TravelGuidesLazyRouteImport.update({
   path: '/travel-guides',
   getParentRoute: () => rootRouteImport,
 } as any).lazy(() => import('./routes/travel-guides.lazy').then((d) => d.Route))
-const TravelLazyRoute = TravelLazyRouteImport.update({
-  id: '/travel',
-  path: '/travel',
-  getParentRoute: () => rootRouteImport,
-} as any).lazy(() => import('./routes/travel.lazy').then((d) => d.Route))
 const ReferencesLazyRoute = ReferencesLazyRouteImport.update({
   id: '/references',
   path: '/references',
@@ -65,7 +59,6 @@ export interface FileRoutesByFullPath {
   '/building': typeof BuildingLazyRoute
   '/projects': typeof ProjectsLazyRoute
   '/references': typeof ReferencesLazyRoute
-  '/travel': typeof TravelLazyRoute
   '/travel-guides': typeof TravelGuidesLazyRoute
   '/travel-guides/$slug': typeof TravelGuidesSlugLazyRoute
 }
@@ -74,7 +67,6 @@ export interface FileRoutesByTo {
   '/building': typeof BuildingLazyRoute
   '/projects': typeof ProjectsLazyRoute
   '/references': typeof ReferencesLazyRoute
-  '/travel': typeof TravelLazyRoute
   '/travel-guides': typeof TravelGuidesLazyRoute
   '/travel-guides/$slug': typeof TravelGuidesSlugLazyRoute
 }
@@ -84,7 +76,6 @@ export interface FileRoutesById {
   '/building': typeof BuildingLazyRoute
   '/projects': typeof ProjectsLazyRoute
   '/references': typeof ReferencesLazyRoute
-  '/travel': typeof TravelLazyRoute
   '/travel-guides': typeof TravelGuidesLazyRoute
   '/travel-guides_/$slug': typeof TravelGuidesSlugLazyRoute
 }
@@ -95,7 +86,6 @@ export interface FileRouteTypes {
     | '/building'
     | '/projects'
     | '/references'
-    | '/travel'
     | '/travel-guides'
     | '/travel-guides/$slug'
   fileRoutesByTo: FileRoutesByTo
@@ -104,7 +94,6 @@ export interface FileRouteTypes {
     | '/building'
     | '/projects'
     | '/references'
-    | '/travel'
     | '/travel-guides'
     | '/travel-guides/$slug'
   id:
@@ -113,7 +102,6 @@ export interface FileRouteTypes {
     | '/building'
     | '/projects'
     | '/references'
-    | '/travel'
     | '/travel-guides'
     | '/travel-guides_/$slug'
   fileRoutesById: FileRoutesById
@@ -123,7 +111,6 @@ export interface RootRouteChildren {
   BuildingLazyRoute: typeof BuildingLazyRoute
   ProjectsLazyRoute: typeof ProjectsLazyRoute
   ReferencesLazyRoute: typeof ReferencesLazyRoute
-  TravelLazyRoute: typeof TravelLazyRoute
   TravelGuidesLazyRoute: typeof TravelGuidesLazyRoute
   TravelGuidesSlugLazyRoute: typeof TravelGuidesSlugLazyRoute
 }
@@ -135,13 +122,6 @@ declare module '@tanstack/react-router' {
       path: '/travel-guides'
       fullPath: '/travel-guides'
       preLoaderRoute: typeof TravelGuidesLazyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/travel': {
-      id: '/travel'
-      path: '/travel'
-      fullPath: '/travel'
-      preLoaderRoute: typeof TravelLazyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/references': {
@@ -187,7 +167,6 @@ const rootRouteChildren: RootRouteChildren = {
   BuildingLazyRoute: BuildingLazyRoute,
   ProjectsLazyRoute: ProjectsLazyRoute,
   ReferencesLazyRoute: ReferencesLazyRoute,
-  TravelLazyRoute: TravelLazyRoute,
   TravelGuidesLazyRoute: TravelGuidesLazyRoute,
   TravelGuidesSlugLazyRoute: TravelGuidesSlugLazyRoute,
 }

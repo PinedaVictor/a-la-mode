@@ -20,6 +20,8 @@ module.exports = {
       grey: "#dddddd",
       iBlue: "#147EFB",
       iGrey: "#E5E5EA",
+      // iMessage dark-mode received bubble, for the contact form.
+      iGreyDark: "#3A3A3C",
       red: "#d93030",
       green: "#04BF20",
       lightOrange: "#EB976E",

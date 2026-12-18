@@ -44,12 +44,6 @@ export const Drawer: React.FC<DrawerProps> = (props) => {
                 <li className=" ">References</li>
               </Link> */}
               <Link
-                to="/travel"
-                activeProps={{ className: "text-orange underline" }}
-              >
-                <li className=" ">travel</li>
-              </Link>
-              <Link
                 to="/travel-guides"
                 activeProps={{ className: "text-orange underline" }}
               >

@@ -18,5 +18,16 @@ export const NewsletterEmbed: React.FC = () => {
     };
   }, []);
 
-  return <div ref={containerRef} />;
+  // The form lives in beehiiv's iframe, so its colours can't be styled from
+  // here. A light colour scheme stops the browser painting an opaque white
+  // backdrop behind it on this dark site. beehiiv's form background is a
+  // pale blue (~#EBF2FA); brightening 10% turns it pure white, and multiply
+  // then makes white take on exactly the paper it sits on.
+  return (
+    <div
+      ref={containerRef}
+      className="mix-blend-multiply [filter:brightness(1.1)]"
+      style={{ colorScheme: "light" }}
+    />
+  );
 };

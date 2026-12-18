@@ -39,6 +39,13 @@
           }
         ]
       }
+    ],
+    "redirects": [
+      {
+        "source": "/travel",
+        "destination": "/travel-guides",
+        "type": 301
+      }
     ]
   }
 }

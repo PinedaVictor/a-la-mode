@@ -43,12 +43,6 @@ export const seoRoutes: RouteSeo[] = [
       "What clients say about working with Victor Pineda, software engineer and founder of Dreamlike Digital."
   },
   {
-    path: "/travel",
-    title: "Travel Videos: Iraq, Taiwan, Vietnam & More | Victor Pineda",
-    description:
-      "Travel videos from Iraq, Taiwan, Vietnam's Cao Bang Loop, Thailand, and Puerto Rico, with routes, safety tips, and where to stay."
-  },
-  {
     path: "/travel-guides",
     title: "Travel Guides That Scare Your Mom | Victor Pineda",
     description:
