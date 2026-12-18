@@ -6,26 +6,23 @@ import { MsgIcon } from "../../assets/icons/MsgIcon";
 import { useContactModal } from "../header/ContactModalContext";
 import { useScrollReveal } from "../header/ScrollRevealContext";
 import { NewsletterEmbed } from "../atomic/molecules/NewsletterEmbed";
-import { SectionLabel } from "./SectionLabel";
+import stampPhoto from "../../assets/images/hero-images/IMG_1335.webp";
+import { RisoHeading } from "./RisoHeading";
+import { Stamp } from "./Stamp";
+import { Postmark } from "./Postmark";
+import { HandArrow } from "./HandArrow";
 import { useInView } from "./useInView";
 
 const HEADER_HEIGHT = 56;
 
-const PERKS = [
-  { mark: "bg-red rounded-full", text: "real costs, down to the bus fare" },
-  { mark: "bg-blue", text: "honest ratings. not everything gets a 10" },
-  { mark: "triangle", text: "where i'd eat, stay, and skip" }
-];
-
-// Hero right half on the home page: a Herbert Bayer style poster for the
-// beehiiv newsletter, with the signup form built in. Replaces the old
-// "Updates" list. The chat CTA at the top is the same one as before and
-// still drives the header's chat icon reveal.
+// Hero right half on the home page: the beehiiv newsletter as an airmail
+// letter. The chat CTA at the top is the same one as before and still
+// drives the header's chat icon reveal.
 export const NewsletterPromo: FC = () => {
   const { toggleContact } = useContactModal();
   const { setChatRevealed } = useScrollReveal();
   const ctaRef = useRef<HTMLButtonElement>(null);
-  const [posterRef, inView] = useInView<HTMLDivElement>(0.15);
+  const [letterRef, inView] = useInView<HTMLDivElement>(0.2);
 
   useLayoutEffect(() => {
     const handleScroll = () => {
@@ -45,14 +42,8 @@ export const NewsletterPromo: FC = () => {
     });
   };
 
-  // Shapes start offset/scaled down and settle into place once visible.
-  const settle = (hidden: string) =>
-    `motion-safe:transition-all motion-safe:duration-1000 motion-safe:ease-out ${
-      inView ? "" : hidden
-    }`;
-
   return (
-    <div className="h-full w-full bg-offWhite px-3 pt-16 pb-12 sm:px-6 md:px-10 md:pt-20">
+    <div className="h-full w-full px-3 pt-16 pb-12 sm:px-6 md:px-10 md:pt-20">
       <button
         ref={ctaRef}
         onClick={handleChatClick}
@@ -69,82 +60,84 @@ export const NewsletterPromo: FC = () => {
 
       <section
         id="newsletter"
-        ref={posterRef}
         aria-labelledby="newsletter-heading"
-        className="relative mx-auto max-w-xl overflow-hidden border-[6px] border-offBlack bg-offWhite px-5 pt-8 pb-8 md:px-10"
+        className="mx-auto max-w-xl scroll-mt-20"
       >
-        {/* Composition: a big red sun top right, a blue block bottom left,
-            and a black bar cutting across on a diagonal. */}
-        <div
-          aria-hidden="true"
-          className={`absolute -right-14 -top-14 h-40 w-40 rounded-full bg-red sm:-right-16 sm:-top-16 sm:h-56 sm:w-56 md:h-72 md:w-72 ${settle(
-            "motion-safe:scale-50 motion-safe:opacity-0"
-          )}`}
+        <RisoHeading
+          as="p"
+          text="letters from somewhere."
+          size="text-5xl sm:text-6xl xl:text-7xl"
+          className="pr-6"
         />
-        <div
-          aria-hidden="true"
-          className={`absolute -bottom-6 -left-6 h-28 w-28 bg-blue ${settle(
-            "motion-safe:-translate-x-full"
-          )}`}
-        />
-        <p
-          aria-hidden="true"
-          className="absolute right-2 bottom-24 hidden origin-bottom-right -rotate-90 font-SFM text-xs lowercase tracking-[0.4em] text-offBlack/60 sm:block"
+        <h2
+          id="newsletter-heading"
+          className="mt-5 font-SFR text-lg lowercase text-offBlack"
         >
-          free · one email per trip · no spam
-        </p>
+          the newsletter:{" "}
+          <span className="font-SFM">travel guides that scare your mom</span>
+        </h2>
 
-        <div className="relative">
-          <SectionLabel number="01" label="newsletter" />
-
-          <h2
-            id="newsletter-heading"
-            className="mt-6 font-BR text-6xl lowercase leading-[0.85] text-offBlack md:text-7xl"
-          >
-            travel
-            <br />
-            guides that
-            <br />
-            scare your
-            <br />
-            mom.
-          </h2>
-
-          <div
-            className={`-mx-10 mt-6 -rotate-3 bg-offBlack py-3 pl-10 pr-4 ${settle(
-              "motion-safe:-translate-x-full"
-            )}`}
-          >
-            <p className="font-BR text-xl lowercase text-yellow sm:text-2xl md:text-3xl">
-              the next trip, in your inbox →
-            </p>
-          </div>
-
-          <ul className="mt-8 flex flex-col gap-3">
-            {PERKS.map((perk) => (
-              <li
-                key={perk.text}
-                className="flex items-center gap-4 font-SFR text-lg lowercase text-offBlack"
-              >
-                {perk.mark === "triangle" ? (
-                  <span
-                    aria-hidden="true"
-                    className="h-0 w-0 shrink-0 border-x-[10px] border-b-[18px] border-x-transparent border-b-yellow"
+        {/* The envelope: airmail stripes around a sheet of cream paper. It
+            lands slightly crooked, like it was dropped on the desk. */}
+        <div
+          ref={letterRef}
+          className={`airmail relative mt-8 p-[10px] shadow-[0_18px_40px_-12px_rgba(27,27,27,0.45)] motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-out ${
+            inView
+              ? "sm:-rotate-1"
+              : "motion-safe:translate-y-6 motion-safe:rotate-2"
+          }`}
+        >
+          <div className="paper relative px-5 pt-6 pb-6 sm:px-8 sm:pt-8">
+            {/* top row: airmail sticker left, stamp + postmark right */}
+            <div className="flex items-start justify-between gap-4">
+              <p className="mt-1 inline-block bg-blue px-2 py-1 font-SFM text-xs lowercase tracking-[0.2em] text-offWhite">
+                par avion · by air mail
+              </p>
+              <div className="relative mr-2 shrink-0">
+                <Stamp className="h-28 w-[5.5rem] rotate-3 sm:h-32 sm:w-24">
+                  <img
+                    src={stampPhoto}
+                    alt=""
+                    decoding="async"
+                    className="h-full w-full object-cover"
                   />
-                ) : (
-                  <span
-                    aria-hidden="true"
-                    className={`h-5 w-5 shrink-0 ${perk.mark}`}
-                  />
-                )}
-                {perk.text}
-              </li>
-            ))}
-          </ul>
+                  <span className="absolute bottom-1 left-1 font-BR text-sm leading-none text-offWhite drop-shadow">
+                    vn
+                  </span>
+                </Stamp>
+                <Postmark
+                  ring="travel guides that scare your mom · "
+                  center="2026"
+                  sub="by air"
+                  className="absolute -left-24 top-8 w-52 -rotate-12 text-red sm:-left-28 sm:w-60"
+                />
+              </div>
+            </div>
 
-          {/* beehiiv's form renders its own input and button inside. */}
-          <div className="relative -mx-5 mt-8 border-y-4 border-offBlack bg-offWhite pt-2 sm:mx-0 sm:border-x-4 sm:px-2 sm:shadow-[10px_10px_0_0_#e6a902]">
-            <NewsletterEmbed />
+            {/* the letter */}
+            <div className="mt-6 max-w-sm font-SFR text-lg lowercase leading-relaxed text-offBlack">
+              <p>hola,</p>
+              <p className="mt-3">
+                one email every time i get back from somewhere: what it
+                actually cost, what was worth it, what wasn't, and where i'd
+                eat again.
+              </p>
+              <p className="mt-3">no spam. unsubscribe whenever.</p>
+              <p className="mt-4 font-BR text-3xl leading-none">— v.</p>
+            </div>
+
+            {/* the address block is where the signup form goes */}
+            <div className="relative mt-8">
+              <div className="flex items-center gap-3">
+                <p className="font-SFM text-sm lowercase tracking-[0.2em] text-offBlack/70">
+                  deliver to
+                </p>
+                <HandArrow className="h-6 w-12 rotate-12 text-red" />
+              </div>
+              <div className="-mx-5 mt-2 border-y-2 border-dashed border-offBlack/40 pt-2 sm:mx-0 sm:border-2">
+                <NewsletterEmbed />
+              </div>
+            </div>
           </div>
         </div>
       </section>

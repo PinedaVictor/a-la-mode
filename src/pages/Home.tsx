@@ -12,8 +12,8 @@ import { NFTLAB } from "../components/office";
 import {
   NewsletterPromo,
   WatchReadSplit,
-  SectionHeading,
-  ClosingBand
+  RisoHeading,
+  SignOff
 } from "../components/bauhaus";
 import { YOUTUBE_URL } from "../configs/youtube";
 
@@ -36,18 +36,23 @@ export const Home: React.FC = () => {
 
         <WatchReadSplit />
 
-        <SectionHeading number="04" title="side b" dot="blue">
-          {"building software, traveling, art, and woodworking. documenting all of it on "}
-          <span className="font-bold text-red underline">
-            <ExternalLink link={YOUTUBE_URL}>youtube.</ExternalLink>
-          </span>
-        </SectionHeading>
+        <div className="flex flex-wrap items-end gap-x-8 gap-y-3 px-5 pb-8 md:px-10">
+          <RisoHeading text="side b" />
+          <p className="max-w-sm pb-2 font-SFR text-lg lowercase text-offBlack">
+            {"building software, traveling, art, and woodworking. documenting all of it on "}
+            <span className="font-bold text-red underline">
+              <ExternalLink link={YOUTUBE_URL}>youtube.</ExternalLink>
+            </span>
+          </p>
+        </div>
         <ImageGrid />
 
-        <SectionHeading number="05" title="art" dot="yellow" />
+        <div className="px-5 pt-24 md:px-10">
+          <RisoHeading text="art" />
+        </div>
         <NFTLAB />
 
-        <ClosingBand />
+        <SignOff />
       </PageWrapper>
     </ImageProvider>
   );

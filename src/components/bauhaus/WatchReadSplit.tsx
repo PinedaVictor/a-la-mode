@@ -9,7 +9,10 @@ import {
   YOUTUBE_SUBSCRIBE_URL,
   featuredGuide
 } from "../../configs/youtube";
-import { SectionLabel } from "./SectionLabel";
+import { type Guide } from "../../types/guide";
+import { RisoHeading } from "./RisoHeading";
+import { Stamp } from "./Stamp";
+import { HandArrow } from "./HandArrow";
 import { useInView } from "./useInView";
 
 const track = (contentType: string) =>
@@ -23,7 +26,7 @@ const VideoPoster: FC<{ id: string; title: string }> = ({ id, title }) => {
   const [playing, setPlaying] = useState(false);
 
   return (
-    <div className="relative aspect-video w-full overflow-hidden border-[6px] border-offBlack bg-offBlack">
+    <div className="relative aspect-video w-full overflow-hidden bg-satBlack">
       {playing ? (
         <iframe
           className="h-full w-full"
@@ -49,11 +52,10 @@ const VideoPoster: FC<{ id: string; title: string }> = ({ id, title }) => {
             decoding="async"
             className="h-full w-full object-cover"
           />
-          {/* Bauhaus play button: a yellow triangle on a black circle. */}
-          <span className="absolute left-1/2 top-1/2 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-offBlack transition group-hover:scale-110">
+          <span className="absolute left-1/2 top-1/2 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-red/90 transition group-hover:scale-110">
             <span
               aria-hidden="true"
-              className="ml-2 h-0 w-0 border-y-[16px] border-l-[26px] border-y-transparent border-l-yellow"
+              className="ml-2 h-0 w-0 border-y-[15px] border-l-[24px] border-y-transparent border-l-offWhite"
             />
           </span>
         </button>
@@ -62,128 +64,196 @@ const VideoPoster: FC<{ id: string; title: string }> = ({ id, title }) => {
   );
 };
 
-// Below the hero: the newest video on the left (red) and the free guide for
-// the same trip on the right (blue). Watch it, then read it.
+// The eye at the centre of Bayer's field-of-vision diagram.
+const Eye: FC = () => (
+  <svg viewBox="0 0 120 70" aria-hidden="true" className="w-28">
+    <path
+      d="M4 35 Q 60 -12 116 35 Q 60 82 4 35 Z"
+      fill="#f2ede3"
+      stroke="#1b1b1b"
+      strokeWidth="3"
+    />
+    <circle cx="60" cy="35" r="19" fill="#004fee" />
+    <circle cx="60" cy="35" r="8" fill="#1b1b1b" />
+    <circle cx="66" cy="29" r="3.5" fill="#f2ede3" />
+  </svg>
+);
+
+const Screen: FC<{ guide: Guide; video: NonNullable<Guide["video"]> }> = ({
+  video
+}) => (
+  <div className="relative bg-offBlack p-4 pb-6 text-offWhite shadow-[0_30px_50px_-20px_rgba(27,27,27,0.6)] sm:p-6">
+    <div className="flex items-center justify-between">
+      <p className="flex items-center gap-2 font-SFM text-xs lowercase tracking-[0.25em]">
+        <span className="h-2.5 w-2.5 rounded-full bg-red motion-safe:animate-pulse" />
+        now showing
+      </p>
+      <p className="font-SFM text-xs lowercase tracking-[0.25em] text-offWhite/60">
+        youtube
+      </p>
+    </div>
+    <div className="mt-4">
+      <VideoPoster id={video.id} title={video.title} />
+    </div>
+    <p className="mt-4 font-SFR text-base">{video.title}</p>
+    <div className="mt-6 flex items-center gap-4">
+      <ExternalLink
+        link={YOUTUBE_SUBSCRIBE_URL}
+        onClick={() => track("home-youtube-subscribe")}
+      >
+        <Stamp className="-rotate-2 transition hover:rotate-0">
+          <span className="block bg-red px-4 py-2 font-BR text-xl lowercase text-offWhite sm:text-2xl">
+            subscribe {YOUTUBE_HANDLE}
+          </span>
+        </Stamp>
+      </ExternalLink>
+      <HandArrow className="hidden h-8 w-14 -scale-x-100 text-yellow sm:block" />
+      <p className="hidden font-SFR text-sm lowercase text-offWhite/70 sm:block">
+        new trips, uncut
+      </p>
+    </div>
+  </div>
+);
+
+// The guide as a ticket: main part on the left, a tear-off stub on the
+// right with the "fare" (the trip's cost headline).
+const Ticket: FC<{ guide: Guide }> = ({ guide }) => (
+  <Link
+    to="/travel-guides/$slug"
+    params={{ slug: guide.slug }}
+    onClick={() => track("home-featured-guide")}
+    className="group relative block shadow-[0_30px_50px_-20px_rgba(27,27,27,0.5)]"
+  >
+    <div className="paper flex">
+      <div className="flex flex-1 gap-4 p-4 sm:gap-6 sm:p-6">
+        <img
+          src={guideImageUrl(guide, guide.cover.src)}
+          alt={guide.cover.alt}
+          loading="lazy"
+          decoding="async"
+          className="aspect-[3/4] w-28 shrink-0 self-start -rotate-2 object-cover shadow-md transition group-hover:rotate-0 sm:w-40"
+        />
+        <div className="min-w-0 text-offBlack">
+          <p className="font-SFM text-xs lowercase tracking-[0.25em] text-red">
+            admit one · free guide
+          </p>
+          <p className="mt-2 font-BR text-3xl lowercase leading-none sm:text-4xl">
+            {guide.title}
+          </p>
+          <p className="mt-3 font-SFR text-sm lowercase sm:text-base">
+            {guide.tagline}
+          </p>
+          <p className="mt-4 font-BR text-xl lowercase">
+            <span className="border-b-[3px] border-blue pb-0.5">
+              read the guide →
+            </span>
+          </p>
+        </div>
+      </div>
+      {/* tear-off stub, with notches punched where the perforation is */}
+      <div className="relative hidden w-36 shrink-0 flex-col justify-between border-l-2 border-dashed border-offBlack/40 p-4 sm:flex">
+        <span className="absolute -left-[9px] -top-2 h-4 w-4 rounded-full bg-offWhite" />
+        <span className="absolute -left-[9px] -bottom-2 h-4 w-4 rounded-full bg-offWhite" />
+        <p className="font-SFM text-xs lowercase tracking-[0.25em] text-offBlack/60">
+          fare
+        </p>
+        <p className="font-SFR text-sm lowercase text-offBlack">
+          {guide.costHeadline ?? "see inside"}
+        </p>
+        <p className="font-SFM text-xs lowercase tracking-[0.2em] text-offBlack/60">
+          {guide.place}
+        </p>
+      </div>
+    </div>
+  </Link>
+);
+
+// Below the hero: the newest trip shown two ways, as two panels angled
+// toward an eye in the middle, after Herbert Bayer's 1930 "field of
+// vision" exhibition diagram. Flat and stacked on smaller screens.
 export const WatchReadSplit: FC = () => {
-  const [ref, inView] = useInView<HTMLElement>(0.15);
+  const [ref, inView] = useInView<HTMLDivElement>(0.2);
   const guide = featuredGuide;
   if (!guide?.video) return null;
 
-  const settle = (hidden: string) =>
-    `motion-safe:transition-all motion-safe:duration-1000 motion-safe:ease-out ${
-      inView ? "" : hidden
+  const swing = (settled: string, start: string) =>
+    `motion-safe:transition-transform motion-safe:duration-1000 motion-safe:ease-out ${
+      inView ? settled : start
     }`;
 
   return (
     <section
-      ref={ref}
       aria-label="Latest video and travel guide"
-      className="mt-16 grid w-screen grid-cols-1 border-y-[6px] border-offBlack lg:grid-cols-2"
+      className="relative mt-20 w-screen overflow-hidden px-5 pt-6 pb-24 lg:px-10"
     >
-      {/* ── watch it ─────────────────────────────────────────────── */}
-      <div className="relative overflow-hidden bg-red px-6 pt-12 pb-14 md:px-12 lg:border-r-[6px] lg:border-offBlack">
-        <div
-          aria-hidden="true"
-          className={`absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-offBlack ${settle(
-            "motion-safe:scale-0"
-          )}`}
-        />
-        <div
-          aria-hidden="true"
-          className={`absolute top-0 right-16 hidden h-full w-4 bg-yellow lg:block ${settle(
-            "motion-safe:-translate-y-full"
-          )}`}
-        />
-        <div className="relative">
-          <SectionLabel number="02" label="youtube" className="text-offWhite" />
-          <h2 className="mt-5 font-BR text-7xl lowercase leading-[0.85] text-offWhite md:text-8xl">
-            watch it.
-          </h2>
-          <p className="mt-3 max-w-md font-SFR text-lg lowercase text-offWhite">
-            the whole trip on video: the route, the rides, the food, the price
-            of everything.
+      <div className="mx-auto max-w-7xl">
+        <div className="flex flex-wrap items-end gap-x-8 gap-y-3">
+          <RisoHeading text="watch it. read it." size="text-6xl md:text-8xl" />
+          <p className="max-w-xs pb-2 font-SFR text-lg lowercase text-offBlack">
+            every trip gets a video and a free written guide. same trip, two
+            ways in.
           </p>
-          <div className="mt-8 max-w-xl">
-            <VideoPoster id={guide.video.id} title={guide.video.title} />
-            <p className="mt-3 font-SFM text-base text-offWhite">
-              {guide.video.title}
-            </p>
-          </div>
-          <div className="mt-8 flex flex-wrap items-center gap-4">
-            <ExternalLink
-              link={YOUTUBE_SUBSCRIBE_URL}
-              onClick={() => track("home-youtube-subscribe")}
-            >
-              <span className="inline-block bg-offBlack px-6 py-3 font-BR text-2xl lowercase text-yellow transition hover:-translate-y-1">
-                subscribe {YOUTUBE_HANDLE} →
-              </span>
-            </ExternalLink>
-          </div>
         </div>
-      </div>
 
-      {/* ── read it ──────────────────────────────────────────────── */}
-      <div className="relative overflow-hidden bg-blue px-6 pt-12 pb-14 md:px-12">
         <div
-          aria-hidden="true"
-          className={`absolute -right-16 -bottom-16 h-48 w-48 rotate-45 bg-yellow ${settle(
-            "motion-safe:rotate-0 motion-safe:opacity-0"
-          )}`}
-        />
-        <div className="relative">
-          <SectionLabel number="03" label="travel guide" className="text-offWhite" />
-          <h2 className="mt-5 font-BR text-7xl lowercase leading-[0.85] text-offWhite md:text-8xl">
-            read it.
-          </h2>
-          <p className="mt-3 max-w-md font-SFR text-lg lowercase text-offWhite">
-            every video gets a free written guide. no sign up, no paywall.
-          </p>
-
-          <Link
-            to="/travel-guides/$slug"
-            params={{ slug: guide.slug }}
-            onClick={() => track("home-featured-guide")}
-            className="group mt-8 flex flex-col gap-6 sm:flex-row sm:items-end"
+          ref={ref}
+          className="relative mt-14 grid items-center gap-12 lg:grid-cols-[1fr_8rem_1fr] lg:gap-0 lg:[perspective:1600px]"
+        >
+          {/* sight lines from the eye out to the panel corners */}
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none"
+            className="pointer-events-none absolute inset-0 hidden h-full w-full text-offBlack/40 lg:block"
           >
-            <div className="relative w-48 shrink-0 sm:w-56">
-              <div
-                aria-hidden="true"
-                className="absolute inset-0 translate-x-4 translate-y-4 bg-offBlack"
+            {[
+              [2, 2],
+              [2, 98],
+              [98, 2],
+              [98, 98]
+            ].map(([x, y]) => (
+              <line
+                key={`${x}-${y}`}
+                x1="50"
+                y1="50"
+                x2={x}
+                y2={y}
+                stroke="currentColor"
+                strokeWidth="1"
+                strokeDasharray="5 6"
+                vectorEffect="non-scaling-stroke"
               />
-              <img
-                src={guideImageUrl(guide, guide.cover.src)}
-                alt={guide.cover.alt}
-                loading="lazy"
-                decoding="async"
-                className="relative aspect-[3/4] w-full border-4 border-offBlack object-cover transition group-hover:-translate-x-1 group-hover:-translate-y-1"
-              />
-            </div>
-            <div className="text-offWhite">
-              <p className="font-SFM text-sm lowercase tracking-[0.25em] text-yellow">
-                {guide.place}
-              </p>
-              <p className="mt-2 font-BR text-4xl lowercase leading-none">
-                {guide.title}
-              </p>
-              <p className="mt-3 font-SFR text-base lowercase">{guide.tagline}</p>
-              {guide.costHeadline && (
-                <p className="mt-4 inline-block bg-offWhite px-3 py-1 font-SFM text-sm text-offBlack">
-                  {guide.costHeadline}
-                </p>
-              )}
-              <p className="mt-5 font-BR text-2xl lowercase"><span className="border-b-4 border-yellow pb-1">
-                read the free guide →</span>
-              </p>
-            </div>
-          </Link>
+            ))}
+          </svg>
 
-          <Link
-            to="/travel-guides"
-            onClick={() => track("home-all-guides")}
-            className="mt-10 inline-block font-SFM text-sm lowercase tracking-[0.25em] text-offWhite underline underline-offset-4"
+          <div
+            className={`relative z-10 origin-right lg:hover:[transform:rotateY(0deg)] ${swing(
+              "lg:[transform:rotateY(16deg)]",
+              "lg:[transform:rotateY(55deg)]"
+            )}`}
           >
-            all travel guides
-          </Link>
+            <Screen guide={guide} video={guide.video} />
+          </div>
+
+          <div className="relative z-10 hidden justify-center lg:flex">
+            <Eye />
+          </div>
+
+          <div
+            className={`relative z-10 origin-left lg:hover:[transform:rotateY(0deg)] ${swing(
+              "lg:[transform:rotateY(-16deg)]",
+              "lg:[transform:rotateY(-55deg)]"
+            )}`}
+          >
+            <Ticket guide={guide} />
+            <Link
+              to="/travel-guides"
+              onClick={() => track("home-all-guides")}
+              className="mt-6 inline-flex items-center gap-2 font-SFM text-sm lowercase tracking-[0.2em] text-offBlack underline underline-offset-4"
+            >
+              all travel guides
+            </Link>
+          </div>
         </div>
       </div>
     </section>

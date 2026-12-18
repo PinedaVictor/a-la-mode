@@ -1,4 +1,4 @@
 export { NewsletterPromo } from "./NewsletterPromo";
 export { WatchReadSplit } from "./WatchReadSplit";
-export { SectionHeading } from "./SectionHeading";
-export { ClosingBand } from "./ClosingBand";
+export { RisoHeading } from "./RisoHeading";
+export { SignOff } from "./SignOff";

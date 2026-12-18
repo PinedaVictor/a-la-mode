@@ -23,8 +23,10 @@ export const NFTLAB: React.FC = () => {
               link="https://www.etsy.com/shop/DreamlikedigitalCo?ref=dashboard-header"
               onClick={handleEtsyClick}
             >
-              <span className="inline-block border-4 border-offBlack bg-yellow px-5 py-2 font-BR text-2xl lowercase text-offBlack shadow-[6px_6px_0_0_#1b1b1b] transition hover:-translate-y-1">
-                shop on etsy →
+              <span className="font-BR text-2xl lowercase text-offBlack">
+                <span className="border-b-[3px] border-red pb-0.5">
+                  shop on etsy →
+                </span>
               </span>
             </ExternalLink>
           </div>
