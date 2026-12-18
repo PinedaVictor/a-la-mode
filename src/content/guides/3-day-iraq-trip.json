@@ -1,0 +1,103 @@
+{
+  "slug": "3-day-iraq-trip",
+  "title": "3 Days in Iraq",
+  "seoTitle": "3 Days in Iraq: Baghdad & Samarra Itinerary With Costs",
+  "seoDescription": "A 3-day Iraq itinerary from my solo trip: e-visa, cash, the apps you need, where to stay in Baghdad, Shabandar Cafe, and a Samarra day trip, with costs.",
+  "tagline": "Baghdad and a day trip to Samarra: visa, cash, apps, and what it cost.",
+  "place": "Baghdad & Samarra, Iraq",
+  "tags": ["Iraq", "Baghdad", "Samarra"],
+  "date": "2025-12-28",
+  "cover": { "src": "cover.jpg", "alt": "3 Days in Iraq guide cover: the spiral minaret of Samarra" },
+  "costHeadline": "Hotel $346.56, food $15–30/day",
+  "video": { "id": "JuYamR-5Ha4", "title": "Go to Iraq! It's one of my favorites" },
+  "relatedVideos": [{ "id": "JQbYaidiAqU", "label": "How I ended up in Iraq and why I loved it" }],
+  "intro": [
+    "Iraqis are some of the kindest people I've ever traveled around. Here's how I did three days in Baghdad and Samarra, and what I'd do differently."
+  ],
+  "sections": [
+    {
+      "heading": "Before you go",
+      "items": [
+        {
+          "name": "Get the e-visa early",
+          "tag": "Visa",
+          "body": "Apply for the e-visa at least 2–3 days before you fly. The sooner the better."
+        },
+        {
+          "name": "Take cash. Enough for the whole trip.",
+          "tag": "Money",
+          "body": "Don't make the mistake I made. If you run out, money can be sent to you and picked up with your passport at a bank, but it took me roughly 3 hours. Make sure you can make calls to someone back home."
+        },
+        {
+          "name": "Apps you'll need",
+          "tag": "Apps",
+          "body": "Careem for English-friendly rideshare and food delivery, or Baly for a slightly cheaper, Arabic-only option."
+        }
+      ]
+    },
+    {
+      "heading": "Where to stay",
+      "items": [
+        {
+          "name": "BAZ Hotel, University District",
+          "tag": "Stay",
+          "price": "$346.56 total",
+          "body": "Clean and quiet, with helpful staff for local recommendations.",
+          "bullets": ["Great location", "Gym", "Breakfast", "Family friendly"],
+          "image": { "src": "baz-hotel.jpg", "alt": "BAZ Hotel in Baghdad's University District" },
+          "mapsQuery": "BAZ Hotel University District Baghdad"
+        }
+      ]
+    },
+    {
+      "heading": "Baghdad",
+      "items": [
+        {
+          "name": "Shabandar Cafe + the markets around it",
+          "tag": "Do",
+          "body": "In a lively cafe district. Have Iraqi tea, try the shisha, and walk the shops around it.",
+          "image": { "src": "iraqi-tea.jpg", "alt": "Iraqi tea at Shabandar Cafe" },
+          "mapsQuery": "Shabandar Cafe Baghdad"
+        },
+        {
+          "name": "Al-Baghdadi Restaurant",
+          "tag": "Eat",
+          "body": "Essential food stop. You pick fresh fish by weight and they cook it over an open fire in the middle of the restaurant.",
+          "image": { "src": "fish-fire.jpg", "alt": "Fish cooking over an open fire at Al-Baghdadi Restaurant" },
+          "mapsQuery": "Al-Baghdadi Restaurant Baghdad"
+        }
+      ]
+    },
+    {
+      "heading": "Samarra day trip",
+      "items": [
+        {
+          "name": "Malwiya Minaret (Great Mosque of Samarra)",
+          "tag": "Do",
+          "price": "Day trip $60",
+          "body": "The iconic spiral minaret, about 1.5 hours north of Baghdad. Worth seeing even if you can't go inside.",
+          "image": { "src": "malwiya.jpg", "alt": "The Malwiya spiral minaret in Samarra" },
+          "mapsQuery": "Great Mosque of Samarra"
+        },
+        {
+          "name": "Abu Dulaf Minaret",
+          "tag": "Do",
+          "body": "20–25 minutes north of Samarra. A quiet ancient ruin with a steep, narrow spiral climb: no rails, no guards, and huge views from the top.",
+          "image": { "src": "abu-dulaf.jpg", "alt": "Abu Dulaf spiral minaret against a blue sky" },
+          "mapsQuery": "Abu Dulaf Mosque Samarra"
+        }
+      ]
+    }
+  ],
+  "costBreakdown": {
+    "heading": "What it cost",
+    "basis": "Per person, in USD.",
+    "rows": [
+      { "label": "Flight from Muscat, Oman", "amount": "$150" },
+      { "label": "Flight from LAX (one way)", "amount": "~$722" },
+      { "label": "Hotel", "amount": "$346.56" },
+      { "label": "Daily food", "amount": "$15–30" },
+      { "label": "Samarra day trip", "amount": "$60" }
+    ]
+  }
+}

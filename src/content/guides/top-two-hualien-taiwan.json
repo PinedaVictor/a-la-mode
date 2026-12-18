@@ -1,0 +1,72 @@
+{
+  "slug": "top-two-hualien-taiwan",
+  "title": "Top Two Things to Do in Hualien, Taiwan",
+  "seoTitle": "Hualien, Taiwan: Taroko Gorge by Scooter + Beach ATVs",
+  "seoDescription": "The two things worth doing in Hualien: Taroko Gorge by scooter and ATVs on the beach. Where to stay, scooter rental and IDP rules, and real prices.",
+  "tagline": "Taroko Gorge by scooter and ATVs on the beach, plus where to stay.",
+  "place": "Hualien, Taiwan",
+  "tags": ["Taiwan", "Hualien"],
+  "date": "2026-07-27",
+  "cover": { "src": "cover.jpg", "alt": "Top Two Things to Do in Hualien guide cover" },
+  "costHeadline": "ATV ride $17.24, scooter ~$25/day",
+  "video": { "id": "HV2T5lMUfTA", "title": "The only 2 things you need to do in Hualien Taiwan" },
+  "relatedVideos": [{ "id": "FxissA1nuLo", "label": "Riding ATVs in Hualien (full ride)" }],
+  "intro": [
+    "Hualien is a scenic train ride down the coast from Taipei, and two things make the trip: a scooter ride up through Taroko Gorge and ATVs on the beach."
+  ],
+  "sections": [
+    {
+      "heading": "Where to stay",
+      "items": [
+        {
+          "name": "Dumbo Hostel",
+          "tag": "Stay",
+          "price": "$34.87/night",
+          "body": "A guesthouse and co-working space with a spacious layout, friendly hosts, and a traditional Taiwanese breakfast. They also sell tour packages where the meetup points and schedules are handled for you.",
+          "mapsQuery": "Dumbo Hostel Hualien"
+        }
+      ]
+    },
+    {
+      "heading": "Getting around",
+      "items": [
+        {
+          "name": "Arthur Scooter Rental",
+          "tag": "Scooter",
+          "price": "$25/day (may be more without an IDP)",
+          "body": "Recommended by the hostel. In Taiwan you need an International Driving Permit endorsed for motorcycles, and rental shops enforce it by law. Without an IDP you can still rent a scooter, it's just more of a hassle.",
+          "mapsQuery": "Arthur Scooter Rental Hualien"
+        }
+      ]
+    },
+    {
+      "heading": "The top two",
+      "items": [
+        {
+          "name": "Taroko Gorge by scooter",
+          "tag": "#1",
+          "body": "A scenic drive up the valley into Taroko National Park. Expect road work or closures from earthquake repairs. Plan a full day on the scooter and pack water and snacks.",
+          "image": { "src": "taroko.jpg", "alt": "River running through the cliffs of Taroko Gorge" }
+        },
+        {
+          "name": "Beach ATVs + whale watching",
+          "tag": "#2",
+          "price": "$17.24",
+          "body": "Ride ATVs along the coast; you can book it straight through Dumbo Hostel. Depending on the season, whale watching runs on the same stretch of coast.",
+          "image": { "src": "atv-river.jpg", "alt": "POV of an ATV crossing a river on the Hualien coast" }
+        }
+      ]
+    }
+  ],
+  "costBreakdown": {
+    "heading": "What it cost",
+    "basis": "Per person, in USD.",
+    "rows": [
+      { "label": "Train from Taipei", "amount": "$13–21" },
+      { "label": "Hostel", "amount": "$34.87" },
+      { "label": "ATV booking", "amount": "$17.24" },
+      { "label": "Scooter rental (1 day)", "amount": "$25 (may be more without an IDP)" },
+      { "label": "Gas", "amount": "$3.15" }
+    ]
+  }
+}

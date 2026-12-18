@@ -2,18 +2,22 @@
 // headless Chrome, and writes static HTML (real content + per-route head tags)
 // so crawlers don't see an empty <div id="root">. Runs after `vite build`.
 //
-//   /           -> dist/index.html
-//   /building   -> dist/building.html   (served at /building via cleanUrls)
+//   /                      -> dist/index.html
+//   /building              -> dist/building.html   (served at /building via cleanUrls)
+//   /travel-guides/<slug>  -> dist/travel-guides/<slug>.html, one per
+//                             src/content/guides/*.json
 
-import { readFile, writeFile } from "node:fs/promises";
-import { resolve } from "node:path";
+import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { dirname, resolve } from "node:path";
 import { preview } from "vite";
 import puppeteer from "puppeteer";
 import {
   seoRoutes,
   canonicalUrl,
+  guideSeo,
   personJsonLd,
-  notFoundSeo
+  notFoundSeo,
+  OG_IMAGE
 } from "../src/configs/seo.ts";
 
 const DIST = resolve(import.meta.dirname, "../dist");
@@ -36,7 +40,19 @@ const BLOCKED_HOSTS = [
 const escapeAttr = (s) =>
   s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
-const setHead = (html, { path, title, description }, { notFound = false } = {}) => {
+const GUIDES_DIR = resolve(import.meta.dirname, "../src/content/guides");
+const guides = await Promise.all(
+  (await readdir(GUIDES_DIR))
+    .filter((f) => f.endsWith(".json"))
+    .map(async (f) => JSON.parse(await readFile(resolve(GUIDES_DIR, f), "utf8")))
+);
+const routes = [...seoRoutes, ...guides.map(guideSeo)];
+
+const setHead = (
+  html,
+  { path, title, description, image, jsonLd: pageJsonLd },
+  { notFound = false } = {}
+) => {
   const url = canonicalUrl(path);
   const replacements = [
     [/<title>[\s\S]*?<\/title>/, `<title>${escapeAttr(title)}</title>`],
@@ -56,7 +72,11 @@ const setHead = (html, { path, title, description }, { notFound = false } = {}) 
       /<meta property="og:description"[^>]*\/>/,
       `<meta property="og:description" content="${escapeAttr(description)}" />`
     ],
-    [/<meta property="og:url"[^>]*\/>/, `<meta property="og:url" content="${url}" />`]
+    [/<meta property="og:url"[^>]*\/>/, `<meta property="og:url" content="${url}" />`],
+    [
+      /<meta property="og:image"[^>]*\/>/,
+      `<meta property="og:image" content="${escapeAttr(image ?? OG_IMAGE)}" />`
+    ]
   ];
   for (const [pattern, value] of replacements) {
     if (!pattern.test(html)) throw new Error(`index.html is missing ${pattern}`);
@@ -71,7 +91,10 @@ const setHead = (html, { path, title, description }, { notFound = false } = {}) 
       .replace(/\s*<meta property="og:url"[^>]*\/>/, "")
       .replace("</head>", () => '    <meta name="robots" content="noindex" />\n  </head>');
   }
-  const jsonLd = `<script type="application/ld+json">${JSON.stringify(personJsonLd)}</script>`;
+  const jsonLd = [personJsonLd, pageJsonLd]
+    .filter(Boolean)
+    .map((data) => `<script type="application/ld+json">${JSON.stringify(data)}</script>`)
+    .join("\n    ");
   return html.replace("</head>", () => `    ${jsonLd}\n  </head>`);
 };
 
@@ -85,9 +108,10 @@ const cleanSnapshot = (html) =>
 const outFile = (path) =>
   resolve(DIST, path === "/" ? "index.html" : `${path.slice(1)}.html`);
 
-// Every router route needs an seo.ts entry: without one it gets no HTML file,
-// and Firebase would serve it to crawlers as a 404 while it works fine in the
-// browser. Fail the build instead of shipping that silently.
+// Every router route needs an seo.ts entry (or, for /travel-guides/$slug, a
+// guide JSON): without one it gets no HTML file, and Firebase would serve it to
+// crawlers as a 404 while it works fine in the browser. Fail the build instead
+// of shipping that silently.
 const routeTree = await readFile(
   resolve(import.meta.dirname, "../src/routeTree.gen.ts"),
   "utf8"
@@ -95,9 +119,15 @@ const routeTree = await readFile(
 const routerPaths = new Set(
   [...routeTree.matchAll(/^\s*path: '([^']+)'/gm)].map((m) => m[1])
 );
-const seoPaths = new Set(seoRoutes.map((r) => r.path));
-const missingSeo = [...routerPaths].filter((p) => !seoPaths.has(p));
-const unknownSeo = [...seoPaths].filter((p) => !routerPaths.has(p));
+// "/travel-guides/$slug" -> /^\/travel-guides\/[^/]+$/
+const pathPattern = (p) =>
+  new RegExp(`^${p.replace(/[.*+?^{}()|[\]\\]/g, "\\$&").replace(/\$[^/]+/g, "[^/]+")}$`);
+const routerPatterns = [...routerPaths].map((p) => [p, pathPattern(p)]);
+const seoPaths = routes.map((r) => r.path);
+const missingSeo = routerPatterns
+  .filter(([, re]) => !seoPaths.some((p) => re.test(p)))
+  .map(([p]) => p);
+const unknownSeo = seoPaths.filter((p) => !routerPatterns.some(([, re]) => re.test(p)));
 if (routerPaths.size === 0 || missingSeo.length || unknownSeo.length) {
   throw new Error(
     `src/configs/seo.ts is out of sync with the router. ` +
@@ -109,13 +139,13 @@ if (routerPaths.size === 0 || missingSeo.length || unknownSeo.length) {
 // Firebase Hosting serves dist/404.html, with a 404 status, for any path
 // that has no file.
 const jobs = [
-  ...seoRoutes.map((route) => ({ route, file: outFile(route.path) })),
+  ...routes.map((route) => ({ route, file: outFile(route.path) })),
   { route: notFoundSeo, file: resolve(DIST, "404.html"), notFound: true }
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${seoRoutes.map((r) => `  <url><loc>${canonicalUrl(r.path)}</loc></url>`).join("\n")}
+${routes.map((r) => `  <url><loc>${canonicalUrl(r.path)}</loc></url>`).join("\n")}
 </urlset>
 `;
 
@@ -177,11 +207,12 @@ try {
   // Write only after every route rendered, so the preview server keeps
   // serving the untouched SPA shell while we snapshot.
   for (const { file, html, textLength } of rendered) {
+    await mkdir(dirname(file), { recursive: true });
     await writeFile(file, html);
     console.log(`prerendered ${file.slice(DIST.length + 1).padEnd(20)} ${textLength} chars of text`);
   }
   await writeFile(resolve(DIST, "sitemap.xml"), sitemap);
-  console.log(`wrote sitemap.xml with ${seoRoutes.length} URLs`);
+  console.log(`wrote sitemap.xml with ${routes.length} URLs`);
 } finally {
   await browser.close();
   await new Promise((done) => server.httpServer.close(done));

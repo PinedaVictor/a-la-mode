@@ -1,0 +1,111 @@
+{
+  "slug": "7-days-in-japan-highlights",
+  "title": "7 Days in Japan: Highlights",
+  "seoTitle": "7 Days in Japan: Tokyo, Osaka & Kyoto Highlights",
+  "seoDescription": "My must-sees from a week in Japan: where to stay in Shinjuku, Senso-ji, a must-try seafood bowl, Dotonbori street food, the best ramen, and Fushimi Inari.",
+  "tagline": "Tokyo, Osaka and a day in Kyoto: the must-sees and the must-eats.",
+  "place": "Tokyo, Osaka & Kyoto, Japan",
+  "tags": ["Japan", "Tokyo", "Osaka", "Kyoto"],
+  "date": "2026-08-30",
+  "cover": { "src": "cover.jpg", "alt": "7 Days in Japan guide cover: Victor mid-kick in front of Senso-ji's pagoda at night" },
+  "intro": [
+    "My top must-sees from a week in Japan. If you have longer, you can knock these out quickly and still have time for more."
+  ],
+  "sections": [
+    {
+      "heading": "Tokyo",
+      "items": [
+        {
+          "name": "Hotel Sunroute Plaza Shinjuku",
+          "tag": "Stay",
+          "body": "A short walk from Shinjuku Station, one of Tokyo's main transit hubs, so getting around the city is easy. Clean, practical rooms.",
+          "bullets": [
+            "Minutes from JR Shinjuku Station",
+            "The Airport Limousine Bus to Haneda and Narita stops at the entrance"
+          ],
+          "image": { "src": "hotel.jpg", "alt": "Hotel Sunroute Plaza Shinjuku at night" },
+          "mapsQuery": "Hotel Sunroute Plaza Shinjuku"
+        },
+        {
+          "name": "Senso-ji",
+          "tag": "Do",
+          "body": "Tokyo's oldest temple, in Asakusa. Amazing for photos. Walk the market streets around it, and you can rent traditional clothing for pictures.",
+          "image": { "src": "kaminarimon.jpg", "alt": "The big red lantern at Senso-ji's Kaminarimon gate" },
+          "mapsQuery": "Senso-ji Asakusa"
+        },
+        {
+          "name": "Meiji Jingu",
+          "tag": "Do",
+          "body": "A calm Shinto shrine in the middle of Shibuya, surrounded by forest.",
+          "image": { "src": "meiji.jpg", "alt": "Wall of sake barrels at Meiji Jingu" },
+          "mapsQuery": "Meiji Jingu"
+        },
+        {
+          "name": "Tokyo Tower",
+          "tag": "See",
+          "image": { "src": "tokyo-tower.jpg", "alt": "Tokyo Tower from the street" },
+          "body": "Tokyo's red-and-white landmark tower.",
+          "mapsQuery": "Tokyo Tower"
+        },
+        {
+          "name": "The Imperial Palace",
+          "tag": "See",
+          "body": "It was closed when I went, but the grounds around it are green and full of history."
+        },
+        {
+          "name": "Zeitaku Don at Tsujihan",
+          "tag": "Must-try food",
+          "price": "1,250–3,600 yen",
+          "body": "A must-try seafood rice bowl. Order the Tokujo (supreme) course: 3,600 yen with extra crab, double sea urchin, and double salmon roe.",
+          "image": { "src": "tokujo.jpg", "alt": "Tokujo seafood bowl piled with salmon roe and sea urchin" },
+          "mapsQuery": "Tsujihan Nihonbashi"
+        }
+      ]
+    },
+    {
+      "heading": "Osaka",
+      "items": [
+        {
+          "name": "Street food on Dotonbori",
+          "tag": "Eat",
+          "body": "Wagyu beef skewers and takoyaki. Lots of vendors sell the same things, so go hungry, try most of them, and pick your favorite.",
+          "image": { "src": "wagyu.jpg", "alt": "Wagyu beef skewers on Dotonbori" },
+          "mapsQuery": "Dotonbori Osaka"
+        },
+        {
+          "name": "The Glico Running Man sign",
+          "tag": "See",
+          "body": "The giant LED runner over the Dotonbori canal, up since 1935. The classic Osaka photo.",
+          "image": { "src": "glico.jpg", "alt": "Victor in front of the Glico Running Man sign" },
+          "mapsQuery": "Glico Sign Dotonbori"
+        },
+        {
+          "name": "Muteppou Ramen",
+          "tag": "Best ramen I've ever had",
+          "body": "Famous for an intensely rich, creamy tonkotsu broth, some of the thickest in Japan.",
+          "image": { "src": "ramen.jpg", "alt": "Bowl of tonkotsu ramen at Muteppou" },
+          "mapsQuery": "Muteppou Ramen Osaka"
+        },
+        {
+          "name": "Osaka Castle",
+          "tag": "Do",
+          "body": "Built in the late 1500s: a five-story main keep surrounded by stone walls, moats, and big park grounds.",
+          "image": { "src": "osaka-castle.jpg", "alt": "Victor in front of Osaka Castle" },
+          "mapsQuery": "Osaka Castle"
+        }
+      ]
+    },
+    {
+      "heading": "Day trip to Kyoto",
+      "items": [
+        {
+          "name": "Fushimi Inari Taisha",
+          "tag": "The 10,000 gates climb",
+          "body": "A mountain trail lined with thousands of bright orange torii gates.",
+          "image": { "src": "fushimi.jpg", "alt": "Victor walking through the torii gates at Fushimi Inari" },
+          "mapsQuery": "Fushimi Inari Taisha"
+        }
+      ]
+    }
+  ]
+}

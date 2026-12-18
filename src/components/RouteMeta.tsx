@@ -1,6 +1,15 @@
 import { type FC, useEffect } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { canonicalUrl, notFoundSeo, seoRoutes } from "../configs/seo";
+import {
+  OG_IMAGE,
+  canonicalUrl,
+  guideSeo,
+  notFoundSeo,
+  seoRoutes
+} from "../configs/seo";
+import { guides } from "../configs/guides";
+
+const allRoutes = [...seoRoutes, ...guides.map(guideSeo)];
 
 // Finds the head tag, creating it if missing, and sets one attribute.
 const upsert = (
@@ -31,13 +40,14 @@ export const RouteMeta: FC = () => {
   useEffect(() => {
     const path =
       pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
-    const route = seoRoutes.find((r) => r.path === path);
+    const route = allRoutes.find((r) => r.path === path);
     const { title, description } = route ?? notFoundSeo;
 
     document.title = title;
     upsert("meta", ["name", "description"], "content", description);
     upsert("meta", ["property", "og:title"], "content", title);
     upsert("meta", ["property", "og:description"], "content", description);
+    upsert("meta", ["property", "og:image"], "content", route?.image ?? OG_IMAGE);
 
     if (route) {
       const url = canonicalUrl(path);
