@@ -8,6 +8,8 @@ module.exports = {
   theme: {
     extend: {},
     colors: {
+      transparent: "transparent",
+      current: "currentColor",
       offBlack: "#1b1b1b",
       yellow: "#e6a902",
       tan: "#d9cab8",

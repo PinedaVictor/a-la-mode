@@ -23,9 +23,3 @@ export type TravelVideo = {
   tags: string[];
 };
 
-export type Announcement = {
-  date: string;
-  title: string;
-  body?: string;
-  link?: string;
-};
