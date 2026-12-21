@@ -130,6 +130,8 @@ if (guide.tips?.length) {
   ul(guide.tips.map(esc));
 }
 
+if (guide.closing) p(esc(guide.closing));
+
 // CTA
 h2("Keep going");
 const items = guide.sections.flatMap((s) => s.items ?? []);
