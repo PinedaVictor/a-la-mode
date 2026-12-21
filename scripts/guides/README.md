@@ -121,14 +121,19 @@ short enough that people click through to the video and the page.
    ```
 
    Put activity images *below* their h3 heading.
+   The paste keeps images but drops their `alt` text and the hero's link
+   (`url`); set both afterwards with `setNodeMarkup` on each `imageBlock`.
 4. Reload the draft and check that every image loads and the links are right.
 
 ## 8. Walk the publish steps (Compose → Audience → Email → Web → Review)
 
 - **Audience:** Email and web, All subscribers. Note the recipient count.
 - **Email:** subject and preview text from `meta.json`; sender "Victor Pineda".
+  Automatic UTM tagging is on (medium `newsletter`, campaign = post slug), so
+  clicks to the guide page show up by name in Google Analytics.
 - **Web:**
-  - Check the post URL slug.
+  - Check the post URL slug: beehiiv turns accented letters into dashes
+    ("Bahía" → `bah-a`), so retype it ASCII (`4-days-in-bahia-solano-colombia`).
   - Set the **post thumbnail**: Upload → *Upload from URL* → the hosted hero URL.
     In "Use from library", clicking an image only previews it, and the checkbox
     is for library management (Delete/Move). Don't use either.
