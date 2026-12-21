@@ -174,6 +174,13 @@
     "emailSubject": "There are no roads to this Colombian beach town",
     "previewText": "Whales, jungle waterfalls, hot springs, and $411 for 4 days.",
     "replyPrompt": "Would you do a trip with no roads in? Hit reply, I read every one.",
-    "hostedImages": {}
+    "hostedImages": {
+      "hero.jpg": "https://media.beehiiv.com/uploads/asset/file/00357499-35f7-4efe-b2c7-7527d108e533/bahia-solano-hero.jpg",
+      "room.jpg": "https://media.beehiiv.com/uploads/asset/file/e177eba5-597c-4dab-8b3d-8eab5cbf549c/bahia-solano-room.jpg",
+      "waterfall.jpg": "https://media.beehiiv.com/uploads/asset/file/fab5e2e6-0a2e-445c-ad28-e84091435d3f/bahia-solano-waterfall.jpg",
+      "whale.jpg": "https://media.beehiiv.com/uploads/asset/file/5b37f84b-3b32-4820-b6e9-dc6ffecbf19f/bahia-solano-whale.jpg",
+      "hotsprings.jpg": "https://media.beehiiv.com/uploads/asset/file/ca9f9ada-280e-4255-8c8a-3c7875d7580f/bahia-solano-hotsprings.jpg",
+      "sea-waterfall.jpg": "https://media.beehiiv.com/uploads/asset/file/83a1c3eb-84e2-4b42-a877-56b1ca0c0e52/bahia-solano-sea-waterfall.jpg"
+    }
   }
 }

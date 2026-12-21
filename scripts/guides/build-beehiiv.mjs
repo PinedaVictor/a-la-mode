@@ -132,8 +132,16 @@ if (guide.tips?.length) {
 
 // CTA
 h2("Keep going");
+const items = guide.sections.flatMap((s) => s.items ?? []);
+const has = [
+  "place",
+  "price",
+  items.some((i) => i.mapsQuery) && "map link",
+  items.some((i) => i.rating != null) && "rating"
+].filter(Boolean);
+const list = has.length > 1 ? `${has.slice(0, -1).join(", ")} and ${has.at(-1)}` : has[0];
 p(
-  `Every place, price, map link and rating from this trip is on one page: ` +
+  `Every ${list} from this trip is on one page: ` +
     `<a href="${pageUrl}"><strong>read the full ${esc(guide.place)} guide</strong></a>.`
 );
 if (guide.relatedVideos?.length)
