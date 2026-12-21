@@ -1,0 +1,179 @@
+{
+  "slug": "bahia-solano-colombia",
+  "title": "4 Days in Bahía Solano, Colombia",
+  "seoTitle": "Bahía Solano, Colombia Travel Guide: 4 Days for $411",
+  "seoDescription": "How to get to Bahía Solano with no roads in, where to stay, whale season, waterfalls, hot springs, and what 4 days in Chocó cost me, per person.",
+  "tagline": "No roads in. Plane, tuk-tuk, motorbike, then across the beach. Here's what it cost.",
+  "place": "Bahía Solano, Colombia",
+  "tags": [
+    "Colombia",
+    "Bahía Solano",
+    "Chocó"
+  ],
+  "date": "2026-12-18",
+  "cover": {
+    "src": "cover.jpg",
+    "alt": "4 Days in Bahía Solano guide cover: jungle meeting the Pacific, seen from a wooden balcony"
+  },
+  "coverDesign": {
+    "photo": "cover-photo.jpg",
+    "kicker": "4 days in",
+    "place": "Bahía Solano",
+    "sub": "Colombia · no roads in · $411 all in",
+    "credit": "Chocó, Colombia's Pacific coast"
+  },
+  "heroImage": {
+    "src": "hero.jpg",
+    "alt": "Victor riding a motorbike across the beach to the hotel"
+  },
+  "costHeadline": "~$411 for 4 days from Medellín",
+  "video": {
+    "id": "08Z-sRwXwkc",
+    "title": "Bahía Solano, Colombia Travel Guide: 4 Days for $411"
+  },
+  "intro": [
+    "There are no roads into Bahía Solano. I took a plane, a tuk-tuk, a motorbike across a hanging bridge, and finally rode across the beach to get to my hotel.",
+    "This isn't the Caribbean. This is Chocó, the jungle side of Colombia's Pacific coast and one of the rainiest places on earth. If you only want sun and sand, skip it. If you want jungle, waterfalls and whales, here's how to get there, where to stay, and exactly what 4 days cost me."
+  ],
+  "sections": [
+    {
+      "heading": "Getting there",
+      "intro": "Fly into Bahía Solano (I came from Medellín), pay the tourist tax at the new airport, then take a tuk-tuk 45 minutes to an hour through the jungle to El Valle. The beach hotels are past El Valle, so the last leg is a motorbike: over a hanging bridge, through some mud, and along the beach. One of the most beautiful rides of my life.",
+      "costs": [
+        {
+          "label": "Flight Medellín ↔ Bahía Solano",
+          "amount": "~300,000 COP round trip (~$85)"
+        },
+        {
+          "label": "Tourist tax on arrival",
+          "amount": "~59,000 COP (~$17)"
+        },
+        {
+          "label": "Tuk-tuk airport → El Valle",
+          "amount": "20,000 COP each way"
+        },
+        {
+          "label": "Motorbike El Valle → beach hotel",
+          "amount": "15,000–25,000 COP each way"
+        }
+      ],
+      "image": {
+        "src": "bridge.jpg",
+        "alt": "Riding a motorbike across the yellow hanging bridge on the way to the hotel"
+      }
+    },
+    {
+      "heading": "When to go",
+      "kicker": "Whale season",
+      "intro": "Humpback whale season runs July to October, with the peak in August. I went in mid-September and there was still plenty of activity. Come in March or December and you'll still get the jungle, but you won't see whales. Expect a mix of sun and rain any time; the rain isn't cold."
+    },
+    {
+      "heading": "Where to stay",
+      "items": [
+        {
+          "name": "Tortuga Bay Eco Hotel",
+          "tag": "Where I stayed",
+          "price": "~$75–100 a night, breakfast included",
+          "body": "On the beach past El Valle. You walk out of your room onto grass, then sand, then the ocean. In whale season you can watch whales go by from the shore with your morning coffee. Dinner is about 45,000 COP (~$13). Comfortable rooms, and I'd stay again.",
+          "image": {
+            "src": "room.jpg",
+            "alt": "Wooden room with a mosquito net over the bed at Tortuga Bay Eco Hotel"
+          },
+          "mapsQuery": "Tortuga Bay Eco Hotel El Valle Chocó"
+        }
+      ]
+    },
+    {
+      "heading": "What to do",
+      "intro": "Every tour starts with a boat ride, and the boat rides are half the show.",
+      "items": [
+        {
+          "name": "Waterfall hike: Cascadas del Tigre",
+          "price": "250,000 COP (~$70) + 10,000 COP waterfall entry",
+          "body": "A boat to Cascadas del Tigre, then up the river to two waterfalls. You will get wet, there are rope climbs, and it's challenging, but it's peaceful and beautiful. There are pools to jump into on the way back down, and a bar shack by the falls for a beer or a coffee after. Bring cash for it.",
+          "image": {
+            "src": "waterfall.jpg",
+            "alt": "Jumping into the pool below a waterfall in the jungle at Cascadas del Tigre"
+          }
+        },
+        {
+          "name": "Whale watching",
+          "price": "Included with the boat tours",
+          "body": "You ride a boat to every tour, so you look for whales on the way at no extra cost. We saw some, but far out; one splash was the closest we got. They're wild animals, so nobody can guarantee a sighting. Still worth it.",
+          "image": {
+            "src": "whale.jpg",
+            "alt": "A humpback whale's tail on the horizon, seen from the tour boat"
+          }
+        },
+        {
+          "name": "Stilt-house pueblo + hot springs hike",
+          "tag": "My favorite",
+          "price": "30,000 COP hot springs entry",
+          "body": "Day two started in heavy rain and we went anyway. Coffee and bread at a panadería in a stilt-house pueblo, then a hike up a river to the hot springs, in water up to your shins. It's challenging: watch your step and watch for logs. By the time we got to the springs, the sun was out. It felt like an expedition.",
+          "image": {
+            "src": "hotsprings.jpg",
+            "alt": "People soaking in the hot springs in the middle of the jungle"
+          }
+        },
+        {
+          "name": "Boat rides and Playa Blanca",
+          "body": "Waterfalls fall straight from the cliffs into the sea. We swam and hung out at Playa Blanca, and on the way back we spotted two sea turtles mating. First time I've ever seen that, and I got it on camera.",
+          "image": {
+            "src": "sea-waterfall.jpg",
+            "alt": "A waterfall dropping from the jungle cliffs into the Pacific"
+          }
+        }
+      ]
+    }
+  ],
+  "costBreakdown": {
+    "heading": "What 4 days cost",
+    "basis": "Per person, 4 days / 3 nights, from Medellín, September 2026. USD at about 3,500 COP.",
+    "rows": [
+      {
+        "label": "Getting there and back (flight, tourist tax, tuk-tuk + motorbike both ways)",
+        "amount": "439,000 COP",
+        "usd": "~$125"
+      },
+      {
+        "label": "Hotel, 3 nights",
+        "amount": "446,000 COP",
+        "usd": "~$127"
+      },
+      {
+        "label": "Tours (Cascadas del Tigre + hot springs day)",
+        "amount": "330,000 COP",
+        "usd": "~$94"
+      },
+      {
+        "label": "Food",
+        "amount": "223,000 COP",
+        "usd": "~$64"
+      }
+    ],
+    "total": {
+      "amount": "~1.44M COP",
+      "usd": "~$411"
+    },
+    "note": "The biggest cost is getting there. My flight from Los Angeles to Medellín was another $335 one way. Food, snacks and tours felt fairly priced."
+  },
+  "tips": [
+    "Bring cash for the whole trip. I don't know of an ATM in El Valle; I took out everything in Medellín. Use the breakdown above to plan.",
+    "Bring bug spray, and then bring more. I didn't, the bugs ate me alive, and I was itchy for weeks.",
+    "Bring water shoes. You'll be walking over a lot of rocks.",
+    "Pack a light windbreaker, a lightweight backpack and sunscreen.",
+    "Expect no cell signal out on tours. The hotel has wifi.",
+    "The Pacific has rough water. If you're a weak swimmer, be careful and ask locals where not to swim.",
+    "Spanish helps. Locals appreciate it.",
+    "Safety: I had no problems. People were friendly and welcoming. If you're unsure, talk to locals and your guide."
+  ],
+  "closing": "Is it worth it? If you want sunny beaches, skip it. If you want jungle, waterfalls, whales and a real adventure, go. And eat the seafood: the sancocho de pescado and the fried fish were some of the best food I've had in my life.",
+  "beehiiv": {
+    "title": "4 Days in Bahía Solano, Colombia",
+    "subtitle": "No roads in. Plane, tuk-tuk, motorbike, then across the beach. Here's what it cost.",
+    "emailSubject": "There are no roads to this Colombian beach town",
+    "previewText": "Whales, jungle waterfalls, hot springs, and $411 for 4 days.",
+    "replyPrompt": "Would you do a trip with no roads in? Hit reply, I read every one.",
+    "hostedImages": {}
+  }
+}

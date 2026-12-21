@@ -35,7 +35,7 @@ const W = 850;
 const H = 1100;
 
 const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
-@font-face{font-family:Bebas;src:url('${url(path.join(root, "src/assets/fonts/BebasNeue-Regular.ttf"))}')}
+@font-face{font-family:Bebas;src:url('${url(path.join(root, "src/assets/fonts/BebasNeue-Regular.woff2"))}')}
 body{margin:0}
 .c{position:relative;width:${W}px;height:${H}px;background:url('${url(path.join(dir, d.photo))}') center/cover;font-family:Bebas,Impact,sans-serif;color:#fff;overflow:hidden}
 .s{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 40%,rgba(0,0,0,0) 72%,rgba(0,0,0,.5) 100%)}
