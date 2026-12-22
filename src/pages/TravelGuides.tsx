@@ -24,7 +24,10 @@ export const TravelGuidesPage: FC = () => {
               }
             </p>
             <div className="mt-4 flex justify-end lg:justify-start">
-              <ChatWithMeCTA contentType="travel-guides-chat-cta" />
+              <ChatWithMeCTA
+                contentType="travel-guides-chat-cta"
+                comment="traveling soon? ask away 👉"
+              />
             </div>
           </div>
           <GuideSignupInline className="mx-auto mt-8 max-w-md lg:mx-0 lg:mt-0 lg:w-[26rem] lg:max-w-none lg:shrink-0" />
