@@ -26,7 +26,7 @@
     "src": "hero.jpg",
     "alt": "Riding a dirt path toward God's Eye mountain, with the hole through the peak on the left"
   },
-  "costHeadline": "~$55–70 for 2 days on the loop",
+  "costHeadline": "~$58–72 for 2 days on the loop",
   "video": {
     "id": "PaoAFeCBhW0",
     "title": "The Cao Bang Loop, Vietnam"
@@ -64,7 +64,7 @@
             "Honda XR 150 dual sports, the popular bike in Vietnam. Get one if you're a more experienced rider.",
             "A couple of 250s if you want more power. Not needed, but they have them."
           ],
-          "price": "Bike rental: 300,000–500,000 VND (~$12–19) including the deposit",
+          "price": "€4 a night for a bed in a 4-bed ensuite dorm (~$5). Bike rental: 300,000–500,000 VND (~$12–19) including the deposit",
           "mapsQuery": "Cao Bang Eco Homestay"
         },
         {
@@ -131,7 +131,7 @@
   ],
   "costBreakdown": {
     "heading": "What the loop cost",
-    "basis": "One rider, 2 days and 1 night on the loop, June 2025. My estimates, with the waterfall prices looked up. USD at about 26,000 VND.",
+    "basis": "One rider: 1 night in Cao Bằng, then 2 days and 1 night on the loop, March 2026. My estimates, with the waterfall prices looked up. USD at about 26,000 VND.",
     "rows": [
       {
         "label": "Bus Hà Nội → Cao Bằng",
@@ -154,16 +154,21 @@
         "usd": "~$4"
       },
       {
+        "label": "Cao Bang Eco Homestay, 1 night before the loop (dorm bed)",
+        "amount": "~130,000 VND (€4)",
+        "usd": "~$5"
+      },
+      {
         "label": "Pá Hideaway, 1 night",
         "amount": "~728,000 VND",
         "usd": "$28"
       }
     ],
     "total": {
-      "amount": "~1.4–1.7M VND",
-      "usd": "~$55–70"
+      "amount": "~1.5–1.9M VND",
+      "usd": "~$58–72"
     },
-    "note": "Not counted: your night in Cao Bằng before the loop, food, and coffee. Prices at the waterfall vary, and some boat operators charge foreigners more."
+    "note": "Not counted: food and coffee. Prices at the waterfall vary, and some boat operators charge foreigners more."
   },
   "tips": [
     "Bring cash. You're heading into a rural part of Vietnam and cash is king. Take out enough at the ATM in Cao Bằng for the whole loop, whether that's two days or five.",
@@ -178,7 +183,7 @@
     "title": "The Cao Bang Loop, Vietnam: 2 Days on a Motorbike",
     "subtitle": "The loop in northern Vietnam that isn't Hà Giang. Waterfalls, karst valleys, and almost no crowds.",
     "emailSubject": "Skip the Hà Giang crowds. Ride this loop instead.",
-    "previewText": "A giant waterfall, a mountain with a hole through it, and 2 days on a motorbike for about $60.",
+    "previewText": "A giant waterfall, a mountain with a hole through it, and 2 days on a motorbike for about $65.",
     "replyPrompt": "Clockwise or counterclockwise? Hit reply, I read every one.",
     "hostedImages": {}
   }
