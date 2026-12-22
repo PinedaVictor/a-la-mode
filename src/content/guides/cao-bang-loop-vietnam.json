@@ -1,0 +1,190 @@
+{
+  "slug": "cao-bang-loop-vietnam",
+  "title": "The Cao Bang Loop, Vietnam: 2 Days on a Motorbike",
+  "seoTitle": "Cao Bang Loop, Vietnam: 2-Day Motorbike Route Guide",
+  "seoDescription": "The Cao Bang Loop, a quieter alternative to Hà Giang: where to rent the bike, the route, Bản Giốc waterfall, God's Eye, and what 2 days cost (~$58–72).",
+  "tagline": "The loop in northern Vietnam that isn't Hà Giang. Waterfalls, karst valleys, and almost no crowds.",
+  "place": "Cao Bằng, Vietnam",
+  "tags": [
+    "Vietnam",
+    "Cao Bằng",
+    "Motorbike loop"
+  ],
+  "date": "2026-12-22",
+  "cover": {
+    "src": "cover.jpg",
+    "alt": "The Cao Bằng Loop guide cover: Bản Giốc waterfall seen from the river"
+  },
+  "coverDesign": {
+    "photo": "cover-photo.jpg",
+    "kicker": "2 days on the",
+    "place": "Cao Bằng Loop",
+    "sub": "Vietnam · motorbike · not Hà Giang",
+    "credit": "Bản Giốc waterfall, Cao Bằng"
+  },
+  "heroImage": {
+    "src": "hero.jpg",
+    "alt": "Riding a dirt path toward God's Eye mountain, with the hole through the peak on the left"
+  },
+  "costHeadline": "~$58–72 for 2 days on the loop",
+  "video": {
+    "id": "PaoAFeCBhW0",
+    "title": "The Cao Bang Loop, Vietnam"
+  },
+  "relatedVideos": [
+    {
+      "id": "7vbbLcL-DOI",
+      "label": "The full uncut GoPro ride of the loop (POV)"
+    }
+  ],
+  "intro": [
+    "There's a better loop than the Hà Giang Loop, and it's also in the north of Vietnam. The Cao Bằng Loop is a beautiful, kick-ass ride, and it isn't flooded with tourists yet.",
+    "I did it in two days on a Honda XR 150. Here's where to rent the bike, where to get cash and gas before you go, my three favorite stops, and roughly what it cost."
+  ],
+  "sections": [
+    {
+      "heading": "Getting there",
+      "intro": "You'll most likely land in or start from Hà Nội. From there, head north to the city of Cao Bằng, where the loop starts and ends. Arrive the day or night before, get a good night's rest, and head out in the morning. You don't have to leave early: 9 or 10 a.m. is fine, depending on the weather.",
+      "costs": [
+        {
+          "label": "Bus Hà Nội → Cao Bằng",
+          "amount": "170,000–290,000 VND (~$7–12)"
+        }
+      ]
+    },
+    {
+      "heading": "Where to stay and rent the bike",
+      "items": [
+        {
+          "name": "Cao Bang Eco Homestay",
+          "tag": "Start here",
+          "body": "My pick in Cao Bằng city. It's clean, and the staff are really friendly. They also rent motorcycles, so even if you stay somewhere else, you can rent your bike from them for the loop.",
+          "bullets": [
+            "Lots of 125cc scooters",
+            "Honda XR 150 dual sports, the popular bike in Vietnam. Get one if you're a more experienced rider.",
+            "A couple of 250s if you want more power. Not needed, but they have them."
+          ],
+          "price": "€4 a night for a bed in a 4-bed ensuite dorm (~$5). Bike rental: 300,000–500,000 VND (~$12–19) including the deposit",
+          "mapsQuery": "Cao Bang Eco Homestay"
+        },
+        {
+          "name": "Pá Hideaway, Ban Gioc",
+          "tag": "Night on the loop",
+          "price": "$28 a night",
+          "body": "Where I stayed on the loop, near the waterfall. It's really nice, and it's close to a rice paddy. If you're a nature lover, it's a good option.",
+          "mapsQuery": "Pá Hideaway Thác Bản Giốc Cao Bằng"
+        }
+      ]
+    },
+    {
+      "heading": "The route",
+      "kicker": "Clockwise or counterclockwise",
+      "intro": "From the homestay, stop at an ATM on your way out of the city, then fill up at the gas station before you head into the mountains. At the junction after the gas station, turn right: left just takes you back into the city. The road is scenic from the start, with houses and mountains everywhere, so pull over for photos and take your time.",
+      "image": {
+        "src": "route.jpg",
+        "alt": "Riding a paved road through green karst hills on the Cao Bằng Loop"
+      },
+      "items": [
+        {
+          "name": "Pick your direction",
+          "body": "This is one of the things I like most about the loop: at the decision point you can ride it clockwise or counterclockwise. I turned right. I did the main loop in two days, but a lot of people take three or four, and many adapt it to the spots they want most. Some even ride all the way out and take another road back. It's very customizable."
+        }
+      ]
+    },
+    {
+      "heading": "My three favorite stops",
+      "items": [
+        {
+          "name": "Ban Gioc waterfall",
+          "price": "~45,000 VND entry; the boat ~50,000 VND",
+          "body": "Thác Bản Giốc, a really epic waterfall. Do the small boat tour out toward the falls. There's no swimming, which bummed me out a bit, but that's just me.",
+          "image": {
+            "src": "waterfall.jpg",
+            "alt": "Bản Giốc waterfall pouring into the green river"
+          },
+          "mapsQuery": "Bản Giốc Waterfall"
+        },
+        {
+          "name": "The valley detour",
+          "body": "Leaving the waterfall, take the detour. It's mountainous, and I really enjoyed it: horses, farms, green landscapes and mountains. You'll reach a point where the road ends and you just turn around. Before you leave the valley, grab a snack and drink water, because it's a long ride to the next stop.",
+          "image": {
+            "src": "valley.jpg",
+            "alt": "A dirt path climbing a green mountain valley, seen from the motorbike"
+          }
+        },
+        {
+          "name": "God's Eye",
+          "tag": "My favorite",
+          "body": "Núi Mắt Thần, the mountain with a hole straight through it. Really beautiful, pretty majestic, and it has its own vibe. My favorite part is the coffee shop overlooking the mountain: get a salted coffee, relax, and enjoy the view. There's also a camp in the valley under God's Eye. If I go back, I'd stay a night there.",
+          "image": {
+            "src": "gods-eye.jpg",
+            "alt": "God's Eye mountain, with a hole straight through the peak, above a green valley"
+          },
+          "mapsQuery": "Núi Mắt Thần Cao Bằng"
+        },
+        {
+          "name": "The bull market",
+          "body": "On the way back down toward Cao Bằng, you'll pass a bull market with some of the most massive bulls I've ever seen."
+        }
+      ]
+    }
+  ],
+  "costBreakdown": {
+    "heading": "What the loop cost",
+    "basis": "One rider: 1 night in Cao Bằng, then 2 days and 1 night on the loop, March 2026. My estimates, with the waterfall prices looked up. USD at about 26,000 VND.",
+    "rows": [
+      {
+        "label": "Bus Hà Nội → Cao Bằng",
+        "amount": "170,000–290,000 VND",
+        "usd": "~$7–12"
+      },
+      {
+        "label": "Bike rental, including deposit",
+        "amount": "300,000–500,000 VND",
+        "usd": "~$12–19"
+      },
+      {
+        "label": "Gas",
+        "amount": "~80,000 VND",
+        "usd": "~$3"
+      },
+      {
+        "label": "Ban Gioc waterfall entry + boat",
+        "amount": "~95,000 VND",
+        "usd": "~$4"
+      },
+      {
+        "label": "Cao Bang Eco Homestay, 1 night before the loop (dorm bed)",
+        "amount": "~130,000 VND (€4)",
+        "usd": "~$5"
+      },
+      {
+        "label": "Pá Hideaway, 1 night",
+        "amount": "~728,000 VND",
+        "usd": "$28"
+      }
+    ],
+    "total": {
+      "amount": "~1.5–1.9M VND",
+      "usd": "~$58–72"
+    },
+    "note": "Not counted: food and coffee. Prices at the waterfall vary, and some boat operators charge foreigners more."
+  },
+  "tips": [
+    "Bring cash. You're heading into a rural part of Vietnam and cash is king. Take out enough at the ATM in Cao Bằng for the whole loop, whether that's two days or five.",
+    "Fill the tank all the way before you leave the city, no matter how much is in it. There are gas stations along the way, but start full.",
+    "Google Maps gets unreliable near the waterfall. It'll show roads that don't exist, and a left turn can be a drop-off. Ask locals: show them a picture of where you're going and they'll point you the right way.",
+    "Check the weather before you set out each day.",
+    "First time in Vietnam? I'd still do the Hà Giang Loop first. It's a great route. Come to Cao Bằng when you want the north without the crowds.",
+    "Stay safe and wear a helmet."
+  ],
+  "closing": "Is it worth it? Yes. It's a great option if you want to avoid heavy tourist areas like Hà Giang, and the waterfall, the valley and God's Eye are worth the ride on their own.",
+  "beehiiv": {
+    "title": "The Cao Bang Loop, Vietnam: 2 Days on a Motorbike",
+    "subtitle": "The loop in northern Vietnam that isn't Hà Giang. Waterfalls, karst valleys, and almost no crowds.",
+    "emailSubject": "Skip the Hà Giang crowds. Ride this loop instead.",
+    "previewText": "A giant waterfall, a mountain with a hole through it, and 2 days on a motorbike for about $65.",
+    "replyPrompt": "Clockwise or counterclockwise? Hit reply, I read every one.",
+    "hostedImages": {}
+  }
+}

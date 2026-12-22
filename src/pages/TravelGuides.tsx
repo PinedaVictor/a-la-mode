@@ -1,10 +1,9 @@
 import { type FC } from "react";
 import { PageWrapper } from "../components/atomic/templates/PageWrapper";
 import { GuideCard } from "../components/atomic/molecules/GuideCard";
-import { GuideSignup } from "../components/atomic/molecules/GuideSignup";
+import { GuideSignupInline } from "../components/atomic/molecules/GuideSignupInline";
 import { ChatWithMeCTA } from "../components/atomic/molecules/ChatWithMeCTA";
 import { H1, Spacer } from "../components/elements";
-import { SpacerSummary } from "../components/atomic/atoms/SpacerSummary";
 import { guides } from "../configs/guides";
 
 // Every guide is a public page at /travel-guides/<slug>, built from
@@ -13,29 +12,31 @@ import { guides } from "../configs/guides";
 export const TravelGuidesPage: FC = () => {
   return (
     <PageWrapper>
+      {/* Two columns from lg up: title, intro and chat on the left, the
+          email signup on the right. Stacked on smaller screens. */}
       <Spacer>
-        <div className="pl-5 pr-5 flex flex-wrap items-end gap-3">
-          <H1 heading="travel guides that scare your mom" />
-          <div className="hidden sm:block -translate-y-3">
-            <ChatWithMeCTA contentType="travel-guides-chat-cta" />
+        <div className="px-5 pb-8 lg:flex lg:items-center lg:gap-10">
+          <div className="min-w-0 lg:flex-1">
+            <H1 heading="travel guides that scare your mom" />
+            <p className="mt-4 pl-1 font-SFR text-2xl">
+              {
+                "From trips I've actually taken: what it cost, what's worth it, and where I'd eat. Free to read, no sign-up."
+              }
+            </p>
+            <div className="mt-4 flex justify-end lg:justify-start">
+              <ChatWithMeCTA
+                contentType="travel-guides-chat-cta"
+                comment="traveling soon? ask away 👉"
+              />
+            </div>
           </div>
+          <GuideSignupInline className="mx-auto mt-8 max-w-md lg:mx-0 lg:mt-0 lg:w-[26rem] lg:max-w-none lg:shrink-0" />
         </div>
       </Spacer>
-      <SpacerSummary>
-        {
-          "From trips I've actually taken: what it cost, what's worth it, and where I'd eat. Free to read, no sign-up."
-        }
-      </SpacerSummary>
-      <div className="pr-5 pb-8 flex justify-end sm:hidden">
-        <ChatWithMeCTA contentType="travel-guides-chat-cta" />
-      </div>
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-5 sm:grid-cols-2 lg:grid-cols-3">
         {guides.map((g) => (
           <GuideCard key={g.slug} guide={g} />
         ))}
-      </div>
-      <div className="mx-auto max-w-3xl px-5">
-        <GuideSignup />
       </div>
     </PageWrapper>
   );
