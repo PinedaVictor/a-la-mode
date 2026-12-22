@@ -185,6 +185,12 @@
     "emailSubject": "Skip the Hà Giang crowds. Ride this loop instead.",
     "previewText": "A giant waterfall, a mountain with a hole through it, and 2 days on a motorbike for about $65.",
     "replyPrompt": "Clockwise or counterclockwise? Hit reply, I read every one.",
-    "hostedImages": {}
+    "hostedImages": {
+      "hero.jpg": "https://media.beehiiv.com/uploads/asset/file/ae927f99-2236-4c57-a257-87fcf5e89eca/cao-bang-hero.jpg",
+      "waterfall.jpg": "https://media.beehiiv.com/uploads/asset/file/29ac3b41-fd6e-4c62-a056-a03a91e5acaf/cao-bang-waterfall.jpg",
+      "route.jpg": "https://media.beehiiv.com/uploads/asset/file/17aceb9c-b8d7-46e7-be7c-2e603fd1c4de/cao-bang-route.jpg",
+      "valley.jpg": "https://media.beehiiv.com/uploads/asset/file/b75e98b3-1a9f-4142-8fa0-8d8bec1f15a5/cao-bang-valley.jpg",
+      "gods-eye.jpg": "https://media.beehiiv.com/uploads/asset/file/221b8c6a-04e9-49f4-a114-f55aaa48c341/cao-bang-gods-eye.jpg"
+    }
   }
 }
