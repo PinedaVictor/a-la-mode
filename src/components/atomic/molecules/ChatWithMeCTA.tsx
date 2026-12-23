@@ -34,7 +34,7 @@ export const ChatWithMeCTA: FC<Props> = ({
       aria-label="Open contact form"
       className={className}
     >
-      <div className="scale-90">
+      <div className="scale-90 [&_p]:whitespace-nowrap">
         <Comment comment={comment} />
       </div>
       <div className="scale-125">

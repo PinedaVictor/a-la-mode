@@ -1,11 +1,10 @@
 import { type FC } from "react";
 import { PageWrapper } from "../components/atomic/templates/PageWrapper";
-import { Projects } from "../components/atomic/organisms/Projects";
 import { H1 } from "../components/elements";
 import { ExternalLink } from "../components/atomic/atoms";
 import { GithubIcon } from "../assets/icons/GithubIcon";
 import { ChatWithMeCTA } from "../components/atomic/molecules/ChatWithMeCTA";
-import { projectsConfig } from "../configs/projects";
+import { ProductShowcase } from "../components/building/ProductShowcase";
 
 export const BuildingPage: FC = () => {
   return (
@@ -28,7 +27,7 @@ export const BuildingPage: FC = () => {
           <div className="flex flex-wrap items-end gap-3">
             <H1 heading="collab" />
             <div className="-translate-y-3">
-              <ChatWithMeCTA contentType="collab-chat-cta" />
+              <ChatWithMeCTA contentType="collab-chat-cta" comment="building something? let's talk 👉" />
             </div>
           </div>
           <p className="mt-4 font-SFR text-lg">
@@ -60,7 +59,7 @@ export const BuildingPage: FC = () => {
           </p>
         </div>
       </div>
-      <Projects projects={projectsConfig} />
+      <ProductShowcase />
     </PageWrapper>
   );
 };
